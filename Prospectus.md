@@ -36,6 +36,7 @@
 11. Account balance information, both Eth and USD
 12. Account score - number of transactions from this account
 
-### Anticipated Platorm/Tooling
-
+### Anticipated Platform/Tooling
+* Android Studio application for creating native android application
+* Web3 for reading and writing to Ethereum block chain
 # Relevant Ethical Principles
