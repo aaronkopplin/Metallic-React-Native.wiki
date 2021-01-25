@@ -6,4 +6,9 @@
 * Meeting with professor to work out logistics and insight on direction.
 * Also to show that dates start from that of the first entry and work their way down.
 
-# Total: 2.0 hours
+### 1/25/2021 (1.5 hours)
+* Regular meeting with group.
+* Introductions in terms of technical backgrounds and experiences we have had.
+* Worked on beginning repository for android app and started work on the prospectus as a group.
+
+# Total: 3.5 hours
