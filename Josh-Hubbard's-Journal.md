@@ -3,3 +3,8 @@
 1.0 hr - Set up development environment (download and install needed development tools and applications)  
 ### 1/22/21 (1.0 hr)
 1.0 hr - Team meeting w/ professor
+### 1/24/21 (1.0 hr)
+1.0 hr - Further setup of development environment (installing/updating Android Studio)
+### 1/25/21 (2.0 hr)
+1.0 hr - Team meeting reviewing group member skills and discussing our development plan
+1.0 hr - Working on the project prospectus
