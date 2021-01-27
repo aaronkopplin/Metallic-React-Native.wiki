@@ -55,19 +55,13 @@ Metallic is an intuitive payment platform, powered by smart contracts on the eth
 
 3.03. Identify, define and address ethical, economic, cultural, legal and environmental issues related to work projects.
 
-3.07. Strive to fully understand the specifications for software on which they work.
-
 3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
 
 3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.
 
 3.14. Maintain the integrity of data, being sensitive to outdated or flawed occurrences.
 
-3.15 Treat all forms of software maintenance with the same professionalism as new development.
-
 4.04. Not engage in deceptive financial practices such as bribery, double billing, or other improper financial practices.
-
-4.05. Disclose to all concerned parties those conflicts of interest that cannot reasonably be avoided or escaped.
 
 6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.
 
@@ -80,7 +74,5 @@ Metallic is an intuitive payment platform, powered by smart contracts on the eth
 7.04. Review the work of others in an objective, candid, and properly-documented way.
 
 8.01. Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
-
-8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
 
 8.05. Improve their knowledge of relevant standards and the law governing the software and related documents on which they work.
