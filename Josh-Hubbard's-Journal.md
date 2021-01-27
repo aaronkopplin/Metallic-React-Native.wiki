@@ -8,4 +8,4 @@
 ### 1/25/21 (2.0 hr)
 1.0 hr - Team meeting reviewing group member skills and discussing our development plan
 1.0 hr - Working on the project prospectus
-##**Total Hours: 6.0 hr**
+## **Total Hours: 6.0 hr**
