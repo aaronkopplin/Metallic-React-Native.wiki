@@ -17,5 +17,7 @@ I had an idea of stuff to add but blanked on it now.
 * Begin working on some app stuff
 
 Front End of App for login and other stuff.
+
 Smart Contract implementation in Java.
+
 Back end stuff.
