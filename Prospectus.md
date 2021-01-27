@@ -45,3 +45,40 @@ Metallic is an intuitive payment platform, powered by smart contracts on the eth
 * Android Studio application for creating native android application
 * Web3 for reading and writing to Ethereum block chain
 # Relevant Ethical Principles
+1.01. Accept full responsibility for their own work.
+
+1.03. Approve software only if they have a well-founded belief that it is safe, meets specifications, passes appropriate tests, and does not diminish quality of life, diminish privacy or harm the environment. The ultimate effect of the work should be to the public good.
+
+3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.
+
+3.03. Identify, define and address ethical, economic, cultural, legal and environmental issues related to work projects.
+
+3.07. Strive to fully understand the specifications for software on which they work.
+
+3.10. Ensure adequate testing, debugging, and review of software and related documents on which they work.
+
+3.13. Be careful to use only accurate data derived by ethical and lawful means, and use it only in ways properly authorized.
+
+3.14. Maintain the integrity of data, being sensitive to outdated or flawed occurrences.
+
+3.15 Treat all forms of software maintenance with the same professionalism as new development.
+
+4.04. Not engage in deceptive financial practices such as bribery, double billing, or other improper financial practices.
+
+4.05. Disclose to all concerned parties those conflicts of interest that cannot reasonably be avoided or escaped.
+
+6.06. Obey all laws governing their work, unless, in exceptional circumstances, such compliance is inconsistent with the public interest.
+
+6.07. Be accurate in stating the characteristics of software on which they work, avoiding not only false claims but also claims that might reasonably be supposed to be speculative, vacuous, deceptive, misleading, or doubtful.
+
+6.08. Take responsibility for detecting, correcting, and reporting errors in software and associated documents on which they work.
+
+7.03. Credit fully the work of others and refrain from taking undue credit.
+
+7.04. Review the work of others in an objective, candid, and properly-documented way.
+
+8.01. Further their knowledge of developments in the analysis, specification, design, development, maintenance and testing of software and related documents, together with the management of the development process.
+
+8.02. Improve their ability to create safe, reliable, and useful quality software at reasonable cost and within a reasonable time.
+
+8.05. Improve their knowledge of relevant standards and the law governing the software and related documents on which they work.
