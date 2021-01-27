@@ -12,7 +12,10 @@ Rather than clutter this page with every meeting we ever had this will be used t
 
 ## Next Meeting | 1/27/2021
 I had an idea of stuff to add but blanked on it now.
+* Get app working in android studio.
+* Import and Testing web3 j (Tutorial or other help guide)
 * Begin working on some app stuff
+
 Front End of App for login and other stuff.
 Smart Contract implementation in Java.
 Back end stuff.
