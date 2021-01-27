@@ -13,7 +13,7 @@ Meeting with professor about project ideas
 ### 1/25/2021 (1 hour)
 Update Android Studio and start experimenting with creating a test ap
 
-### 1/25/2021 (TIME)
+### 1/25/2021 (1 hour)
 Team meeting to begin writing prospectus
 
-# Total: 4.5 hours
+# Total: 5.5 hours
