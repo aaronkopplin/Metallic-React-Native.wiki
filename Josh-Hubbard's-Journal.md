@@ -11,4 +11,4 @@
 ### 1/27/21 (1.0 hr)
 1.0 hr - **Team meeting** to finalize the prospectus and get started on feasibility report.
 
-## **Total: 6.0 hours**
+## **Total: 7.0 hours**
