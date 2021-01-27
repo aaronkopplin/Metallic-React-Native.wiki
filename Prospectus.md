@@ -44,6 +44,8 @@ Metallic is an intuitive payment platform, powered by smart contracts on the eth
 ### Anticipated Platform/Tooling
 * Android Studio application for creating native android application
 * Web3 for reading and writing to Ethereum block chain
+* Google's android API for Java mobile app development.
+* Ethereum's solidity API for use of smart contracts
 # Relevant Ethical Principles
 1.01. Accept full responsibility for their own work.
 
