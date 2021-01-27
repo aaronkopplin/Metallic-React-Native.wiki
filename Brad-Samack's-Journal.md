@@ -11,4 +11,7 @@
 * Introductions in terms of technical backgrounds and experiences we have had.
 * Worked on beginning repository for android app and started work on the prospectus as a group.
 
+### 1/27/2021 (1.5 hours)
+* Finished github refresher tutorial
+
 # Total: 3.5 hours
