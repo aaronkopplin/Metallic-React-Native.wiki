@@ -16,6 +16,6 @@ Back end stuff.
 ## Next Meeting | 2/1/2021
 ### 9am - 9:30
 * Prospectus Review with professor
-#### 4pm
+### 4pm
 * Reconvene on progress and getting app to work in android studio.
 * Recap on any notable updates that we have made.
