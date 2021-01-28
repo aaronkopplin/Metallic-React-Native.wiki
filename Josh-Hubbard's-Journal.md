@@ -10,6 +10,6 @@
 1.0 hr - Working on the project prospectus.
 ### 1/27/21 (5.0 hr)
 1.0 hr - **Team meeting** to finalize the prospectus and get started on feasibility report.
-2.0 hr - Worked with Aaron to get smart contracts working
+2.0 hr - Worked with Aaron to get smart contracts working  
 2.0 hr - Github tutorial
 ## **Total: 10.0 hours**
