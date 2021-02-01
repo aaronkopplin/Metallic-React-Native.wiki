@@ -24,11 +24,6 @@ React Native Tutorial
 
 Start Feasibility Presentation
 
-If we focus less on crypto payments then hypothetically couldn't we open the app up to more than just Ethereum?
-
-Smart contracts are Ethereum's biggest (and safest?) strength, but since all crypto uses Public / Private Keys it could be like 
-the crypto wallet site, but without the cost of creating a temporary account.
-
 ## 1/27/2021 | Wednesday Meeting '4'
 Get app working in android studio.
 
