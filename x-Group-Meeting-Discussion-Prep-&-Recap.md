@@ -5,23 +5,32 @@ Listing of meetings and content that was discussed in those meetings. Also list 
 
 ## Next Meeting | 2/1/2021
 ### 9am - 9:30
-* Prospectus Review with professor
-* Offload crypto payment outside of app to avoid hang ups
-* Legal issues, may / may not be worth it?
-* React native app vs android?
-* P2P data storage vs server/database
-* Aim for workable product rather than being nit picky.
+> Prospectus Review with professor
+
+Offload crypto payment outside of app to avoid hang ups
+
+Legal issues, may / may not be worth it?
+
+React native app vs android?
+
+P2P data storage vs server/database
+
+Aim for workable product rather than being nit picky.
 
 ### 4pm
-* Discuss options for progressing forward
-* If we focus less on crypto payments then hypothetically couldn't we open the app up to more than just Ethereum?
+Discuss options for progressing forward
+
+If we focus less on crypto payments then hypothetically couldn't we open the app up to more than just Ethereum?
+
 Smart contracts are Ethereum's biggest (and safest?) strength, but since all crypto uses Public / Private Keys it could be like 
 the crypto wallet site, but without the cost of creating a temporary account.
 
 ## Previous Meeting | 1/27/2021
-* Get app working in android studio.
-* Import and Testing web3 j (Tutorial or other help guide)
-* Begin working on some app stuff
+Get app working in android studio.
+
+Import and Testing web3 j (Tutorial or other help guide)
+
+Begin working on some app stuff
 
 Front End of App for login and other stuff.
 
@@ -30,17 +39,27 @@ Smart Contract implementation in Java.
 Back end stuff.
 
 ## Meeting 2 | 1/22/2021
-Meeting with professor to gain direction on project.
-* What kind of app are we aiming to make?
-* Logistics back and forth with username stuff
-* Biggest hurdle / prevention from being able to make our app?
-* App itself is transaction based, so how big of a role will crypto serve?
-* Html 5 can store local data
-* React native vs Ios Native vs Android Native
+> Meeting with professor to gain direction on project.
+
+What kind of app are we aiming to make?
+
+Logistics back and forth with username stuff
+
+Biggest hurdle / prevention from being able to make our app?
+
+App itself is transaction based, so how big of a role will crypto serve?
+
+Html 5 can store local data
+
+React native vs Ios Native vs Android Native
 
 ## Meeting 1 | 1/20/2021
-First Meeting of the group.
-* Introduced project pitch and idea to the group
-* Brief summary of Crypto and Block Chain and how it works
-* Mobile app vs Desktop App?
-* Ethereum as currency platform.
+> First Meeting of the group.
+
+Introduced project pitch and idea to the group
+
+Brief summary of Crypto and Block Chain and how it works
+
+Mobile app vs Desktop App?
+
+Ethereum as currency platform.
