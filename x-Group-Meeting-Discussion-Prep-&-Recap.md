@@ -1,17 +1,7 @@
 ## Description
-Rather than clutter this page with every meeting we ever had this will be used to detail topics we wish to discuss for upcoming meetings as well as events that happened in the previous meeting we have had. A lengthier history of meetings with everything discussed in them may be added somewhere, but right now just trying to feel around with structure.
-
-## Previous Meeting | 1/27/2021
-I had an idea of stuff to add but blanked on it now.
-* Get app working in android studio.
-* Import and Testing web3 j (Tutorial or other help guide)
-* Begin working on some app stuff
-
-Front End of App for login and other stuff.
-
-Smart Contract implementation in Java.
-
-Back end stuff.
+Listing of meetings and content that was discussed in those meetings. Also list next meeting dates and topics we expect to discuss along with things to have accomplished by that time.
+### Important Upcoming Dates
+* Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
 
 ## Next Meeting | 2/1/2021
 ### 9am - 9:30
@@ -24,3 +14,33 @@ Back end stuff.
 
 ### 4pm
 * Discuss options for progressing forward
+* If we focus less on crypto payments then hypothetically couldn't we open the app up to more than just Ethereum?
+Smart contracts are Ethereum's biggest (and safest?) strength, but since all crypto uses Public / Private Keys it could be like 
+the crypto wallet site, but without the cost of creating a temporary account.
+
+## Previous Meeting | 1/27/2021
+* Get app working in android studio.
+* Import and Testing web3 j (Tutorial or other help guide)
+* Begin working on some app stuff
+
+Front End of App for login and other stuff.
+
+Smart Contract implementation in Java.
+
+Back end stuff.
+
+## Meeting 2 | 1/22/2021
+Meeting with professor to gain direction on project.
+* What kind of app are we aiming to make?
+* Logistics back and forth with username stuff
+* Biggest hurdle / prevention from being able to make our app?
+* App itself is transaction based, so how big of a role will crypto serve?
+* Html 5 can store local data
+* React native vs Ios Native vs Android Native
+
+## Meeting 1 | 1/20/2021
+First Meeting of the group.
+* Introduced project pitch and idea to the group
+* Brief summary of Crypto and Block Chain and how it works
+* Mobile app vs Desktop App?
+* Ethereum as currency platform.
