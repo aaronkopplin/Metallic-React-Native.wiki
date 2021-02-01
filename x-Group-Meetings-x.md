@@ -69,3 +69,5 @@ Brief summary of Crypto and Block Chain and how it works
 Mobile app vs Desktop App?
 
 Ethereum as currency platform.
+
+Group Meetings Every Monday and Wednesday @4pm
