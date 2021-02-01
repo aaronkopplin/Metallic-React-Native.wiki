@@ -4,7 +4,7 @@ Listing of meetings and content that was discussed in those meetings. Also list 
 * Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
 * In person Meeting in class February 10th @4pm
 ## 2/3/2021 | Wednesday Meeting '6' Upcoming
-> Feasibility Report Workday
+> Feasibility Presentation Workday
 
 ## 2/1/2021 | Monday Meeting '5'Previous
 ### 9am - 9:30
