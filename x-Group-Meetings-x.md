@@ -2,6 +2,7 @@
 Listing of meetings and content that was discussed in those meetings. Also list next meeting dates and topics we expect to discuss along with things to have accomplished by that time.
 ### Important Upcoming Dates
 * Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
+* In person Meeting in class February 10th @4pm
 
 ## 2/1/2021 | Monday Meeting '5' Upcoming
 ### 9am - 9:30
@@ -18,7 +19,8 @@ P2P data storage vs server/database
 Aim for workable product rather than being nit picky.
 
 ### 4pm
-Discuss options for progressing forward
+####TODO
+React Native Tutorial
 
 Start Feasibility Presentation
 
