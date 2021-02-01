@@ -19,7 +19,7 @@ P2P data storage vs server/database
 Aim for workable product rather than being nit picky.
 
 ### 4pm
-#### TODO
+#### **TODO**
 React Native Tutorial
 
 Start Feasibility Presentation
