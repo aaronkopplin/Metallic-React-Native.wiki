@@ -16,4 +16,10 @@ Update Android Studio and start experimenting with creating a test ap
 ### 1/25/2021 (1 hour)
 Team meeting to begin writing prospectus
 
-# Total: 5.5 hours
+### 1/27/2021 (1 hour)
+Team meeting to finish writing prospectus
+
+### 1/29/2021 (1 hour)
+Fixed license agreement error in Android Studio and started researching web3j
+
+# Total: 7.5 hours
