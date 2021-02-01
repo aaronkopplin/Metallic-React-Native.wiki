@@ -21,4 +21,4 @@
 * Prospectus review meeting with professor
 * Organizing and formatting wiki (Adding Links to homepage for easy navigation and group meetings page)
 
-# Total: 7.0 hours
+# Total: 7.5 hours
