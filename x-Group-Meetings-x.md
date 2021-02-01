@@ -58,7 +58,7 @@ App itself is transaction based, so how big of a role will crypto serve?
 
 Html 5 can store local data
 
-React native vs Ios Native vs Android Native
+React native vs IOS Native vs Android Native
 
 ## 1/20/2021 | Monday Meeting '1'
 > First Meeting of the group.
