@@ -17,4 +17,7 @@
 * Setting up work for next steps in project progress
 * Getting android studio to work with our code.
 
-# Total: 6.5 hours
+## 2/1/2021 (0.5 hours)
+* Prospectus review meeting with professor
+
+# Total: 7.0 hours
