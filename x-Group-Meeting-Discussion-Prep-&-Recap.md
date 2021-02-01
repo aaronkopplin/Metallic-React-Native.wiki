@@ -23,5 +23,4 @@ Back end stuff.
 * Aim for workable product rather than being nit picky.
 
 ### 4pm
-* Reconvene on progress and getting app to work in android studio.
-* Recap on any notable updates that we have made.
+* Discuss options for progressing forward
