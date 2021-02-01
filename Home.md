@@ -1,4 +1,4 @@
-## Welcome to the Metallic-Android wiki
+## Welcome to the Metallic wiki
 Below is a list of topics that the wiki has content covering separated by heading.
 
 Interestingly if you don't call this page "home" the wiki tab just displays the name of all the pages without showing a home page.
