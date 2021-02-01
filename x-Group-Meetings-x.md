@@ -3,7 +3,7 @@ Listing of meetings and content that was discussed in those meetings. Also list 
 ### Important Upcoming Dates
 * Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
 
-## 2/1/2021 | Next Monday Meeting '5'
+## 2/1/2021 | Monday Meeting '5' *Upcoming
 ### 9am - 9:30
 > Prospectus Review with professor
 
@@ -27,7 +27,7 @@ If we focus less on crypto payments then hypothetically couldn't we open the app
 Smart contracts are Ethereum's biggest (and safest?) strength, but since all crypto uses Public / Private Keys it could be like 
 the crypto wallet site, but without the cost of creating a temporary account.
 
-## 1/27/2021 | Previous Wednesday Meeting '4'
+## 1/27/2021 | Wednesday Meeting '4'
 Get app working in android studio.
 
 Import and Testing web3 j (Tutorial or other help guide)
