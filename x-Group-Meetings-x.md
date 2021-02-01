@@ -41,7 +41,7 @@ Back end stuff.
 ## Monday Meeting '3' | 1/25/2021
 Began working on prospectus
 
-####TODO
+*TODO:*
 Each member add their respective background and growth areas.
 
 ## Friday Meeting '2' | 1/22/2021
