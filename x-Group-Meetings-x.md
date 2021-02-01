@@ -26,6 +26,8 @@ React Native Tutorial / Familiarization
 
 Swap Github over to react native
 
+Zenhub Tutorial
+
 ## 1/27/2021 | Wednesday Meeting '4'
 Get app working in android studio.
 
