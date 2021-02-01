@@ -38,6 +38,12 @@ Smart Contract implementation in Java.
 
 Back end stuff.
 
+## Meeting 3 | 1/25/2021
+Began working on prospectus
+
+####TODO
+Each member add their respective background and growth areas.
+
 ## Meeting 2 | 1/22/2021
 > Meeting with professor to gain direction on project.
 
