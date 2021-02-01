@@ -20,6 +20,8 @@ Aim for workable product rather than being nit picky.
 ### 4pm
 Discuss options for progressing forward
 
+Start Feasibility Presentation
+
 If we focus less on crypto payments then hypothetically couldn't we open the app up to more than just Ethereum?
 
 Smart contracts are Ethereum's biggest (and safest?) strength, but since all crypto uses Public / Private Keys it could be like 
