@@ -17,9 +17,10 @@
 * Setting up work for next steps in project progress
 * Getting android studio to work with our code.
 
-## 2/1/2021 (2 hours)
+## 2/1/2021 (2.5 hours)
 * Prospectus review meeting with professor
 * Organizing and formatting wiki (Adding Links to homepage for easy navigation and group meetings page)
 * Meeting with group 
 * React native tutorial
-# Total: 8.5 hours
+
+# Total: 9.0 hours
