@@ -26,7 +26,7 @@ React Native Tutorial / Familiarization
 
 Swap Github over to react native
 
-### Languages / Content to install: Node.js / Expo / VS Code extensions from video if you want to
+### Languages / Content to install: [Node.js](https://nodejs.org/en/download/) / Expo / VS Code extensions from [video](https://www.youtube.com/watch?v=0-S5a0eXPoc&feature=youtu.be)if you want to
 
 Zenhub Tutorial
 
