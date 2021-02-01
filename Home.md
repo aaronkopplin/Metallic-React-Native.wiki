@@ -1,4 +1,5 @@
-## Welcome to the Metallic-Android wiki!
+## Welcome to the Metallic-Android wiki
+Below is a list of topics that the wiki has content covering separated by heading.
 
 ### Journals
 [Aaron Kopplin](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
@@ -9,5 +10,7 @@
 
 [Myren Mitchell](https://github.com/aaronkopplin/Metallic-Android/wiki/Myren-Mitchell's-Journal)
 
-### Course Documents
+### Documents and Organization
 [Prospectus](https://github.com/aaronkopplin/Metallic-Android/wiki/Prospectus)
+
+[Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
