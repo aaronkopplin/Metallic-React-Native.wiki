@@ -26,6 +26,8 @@ React Native Tutorial / Familiarization
 
 Swap Github over to react native
 
+### Languages / Content to install: Node.js / Expo / VS Code extensions from video if you want to
+
 Zenhub Tutorial
 
 ## 1/27/2021 | Wednesday Meeting '4'
