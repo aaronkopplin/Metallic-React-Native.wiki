@@ -3,7 +3,7 @@ Listing of meetings and content that was discussed in those meetings. Also list 
 ### Important Upcoming Dates
 * Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
 
-## 2/1/2021 | Monday Meeting '5' *Upcoming
+## 2/1/2021 | Monday Meeting '5' Upcoming
 ### 9am - 9:30
 > Prospectus Review with professor
 
