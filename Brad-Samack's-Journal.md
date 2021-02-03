@@ -23,7 +23,7 @@
 * Meeting with group 
 * React native tutorial
 
-## 2/3/2021 (1.5 hours)
+## 2/3/2021 (2.0 hours)
 * Working on Feasibility report with group
 
-# Total: 10.5 hours
+# Total: 11.0 hours
