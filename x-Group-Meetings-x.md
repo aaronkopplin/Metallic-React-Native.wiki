@@ -3,10 +3,21 @@ Listing of meetings and content that was discussed in those meetings. Also list 
 ### Important Upcoming Dates
 * Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
 * In person Meeting in class February 10th @4pm
-## 2/3/2021 | Wednesday Meeting '6' Upcoming
+
+## 2/5/2021 | Friday Meeting '7' Upcoming @9am
+> Continue working on Feasibility Presentation.
+
+## 2/3/2021 | Wednesday Meeting '6' previous
 > Feasibility Presentation Workday
 
-## 2/1/2021 | Monday Meeting '5'Previous
+Started feasibility report and populating it for the presentation.
+
+####TODO: 
+Zenhub tutorial / populating the workspace. 
+
+Continue working on feasibility report.
+
+## 2/1/2021 | Monday Meeting '5'
 ### 9am - 9:30
 > Prospectus Review with professor
 
