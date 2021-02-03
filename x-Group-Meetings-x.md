@@ -12,7 +12,7 @@ Listing of meetings and content that was discussed in those meetings. Also list 
 
 Started feasibility report and populating it for the presentation.
 
-####TODO: 
+#### TODO: 
 Zenhub tutorial / populating the workspace. 
 
 Continue working on feasibility report.
