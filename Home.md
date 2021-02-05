@@ -13,7 +13,7 @@ Below is a list of topics that the wiki has content covering separated by headin
 ### Documents and Organization
 [Prospectus](https://github.com/aaronkopplin/Metallic-Android/wiki/Prospectus)
 
-[Feasibility Report](https://github.com/aaronkopplin/Metallic-Android/wiki/Feasibility-Report)
+[Feasibility Report Google Doc](https://docs.google.com/document/d/1R-9m7JWZvdInR1MdCe9LBCk2_-Ao-qMuptcRif5z-hA/edit?usp=sharing)
 
 [Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
 
