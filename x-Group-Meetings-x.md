@@ -1,13 +1,17 @@
 ## Description
 Listing of meetings and content that was discussed in those meetings. Also list next meeting dates and topics we expect to discuss along with things to have accomplished by that time.
 ### Important Upcoming Dates
-* Monday Feb 8th 2021 Feasibility Presentation Due @ 5pm.
-* In person Meeting in class February 10th @4pm
 
-## 2/5/2021 | Friday Meeting '7' Upcoming @9am
+## 2/11/2021 | Wednesday Meeting '9'
+> Begin/Continue Sprint 1 progress
+
+## 2/9/2021 | Monday In Class '8'
+> Feasibility Presentation.
+
+## 2/5/2021 | Friday Meeting '7' 
 > Continue working on Feasibility Presentation.
 
-## 2/3/2021 | Wednesday Meeting '6' previous
+## 2/3/2021 | Wednesday Meeting '6'
 > Feasibility Presentation Workday
 
 Started feasibility report and populating it for the presentation.
