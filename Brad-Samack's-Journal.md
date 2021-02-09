@@ -24,4 +24,4 @@ Work on Feasibility presentation with group.
 ## 2/9/2021 (1.25 hours)
 Feasibility Presentations
 
-# Total: 11.0 hours
+# Total: 13.25 hours
