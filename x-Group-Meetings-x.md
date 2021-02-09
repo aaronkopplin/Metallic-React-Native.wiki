@@ -2,7 +2,7 @@
 Listing of meetings and content that was discussed in those meetings. Also list next meeting dates and topics we expect to discuss along with things to have accomplished by that time.
 ### Important Upcoming Dates
 
-## 2/11/2021 | Wednesday Meeting '9'
+## 2/11/2021 | Wednesday Meeting '9' Upcoming
 > Begin/Continue Sprint 1 progress
 
 ## 2/9/2021 | Monday In Class '8'
