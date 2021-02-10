@@ -1,6 +1,4 @@
-### Welcome to the Metallic wiki
-Below is a list of topics that the wiki has content covering separated by heading.
-
+### Welcome to the Metallic wiki!
 ## Journals
 [Aaron Kopplin](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
 
