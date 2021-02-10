@@ -15,4 +15,12 @@ meet with professor for prospectus, meet with team to discuss changing direction
 begin working on react native app and configure github  
 for app and what next steps are  
 **2/3/2021 (2 hours)**  
-begin working on feasability report
+begin working on feasability report  
+**2/5/2021 (2 hours)**  
+finish feasability report  
+**2/8/2021 (2 hours)**  
+present to class  
+**2/10/2021 (2 hours)**  
+define flow for app and begin working on database  
+TOTAL  
+21.5 hours   
