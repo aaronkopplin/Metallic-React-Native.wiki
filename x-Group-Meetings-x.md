@@ -6,7 +6,10 @@ March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 
 ## 2/11/2021 | Wednesday Meeting '9' Upcoming
 > Begin/Continue Sprint 1 progress
-Utilize react navigation library.
+
+Utilize/add react navigation library.
+
+Begin work on database
 
 ## 2/9/2021 | Monday In Class '8'
 > Feasibility Presentation.
