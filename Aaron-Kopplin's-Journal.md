@@ -22,5 +22,5 @@ finish feasability report
 present to class  
 **2/10/2021 (2 hours)**  
 define flow for app and begin working on database  
-TOTAL  
+***TOTAL***  
 21.5 hours   
