@@ -2,6 +2,7 @@
 Listing of meetings and content that was discussed in those meetings. Also list next meeting dates and topics we expect to discuss along with things to have accomplished by that time.
 ### Important Upcoming Dates
 February 22nd 2021 Sprint 1 due @5pm and Team Eval 3
+
 March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 
 ## 2/11/2021 | Wednesday Meeting '9' Upcoming
