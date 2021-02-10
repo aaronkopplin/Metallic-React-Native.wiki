@@ -11,6 +11,13 @@ Utilize/add react navigation library.
 
 Begin work on database
 
+#### Installs needed to run React Navigation stack and container
+> npm install @react-navigation/native
+> npm install @react-navigation/stack
+> npm install react-native-reanimated react-native-gesture-handler react-native-screens react-native-safe-area-context @react-native-community/masked-view
+> If on windows: Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+> expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
+
 ## 2/9/2021 | Monday In Class '8'
 > Feasibility Presentation.
 
