@@ -5,7 +5,10 @@ February 22nd 2021 Sprint 1 due @5pm and Team Eval 3
 
 March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 
-## 2/11/2021 | Wednesday Meeting '9' Upcoming
+## 2/15/2021 | Monday Meeting '10' Upcoming
+> Reconvene on progress of app so far.
+
+## 2/11/2021 | Wednesday Meeting '9'
 > Begin/Continue Sprint 1 progress
 
 Utilize/add react navigation library.
