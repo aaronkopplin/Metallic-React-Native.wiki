@@ -8,10 +8,15 @@ March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 ## 2/15/2021 | Monday Meeting '10' Upcoming
 > Reconvene on progress of app so far.
 
+## 2/12/2021 | Friday partial-Meeting '9.5' @9:30am
+> Brad and Josh work on wire framing with react
+
+> Investigate potential to separate App.js into individual files so we can work separately.
+
 ## 2/11/2021 | Wednesday Meeting '9'
 > Begin/Continue Sprint 1 progress
 
-Utilize/add react navigation library.
+Utilize/add react navigation library. Look into tutorials for programming and creating page details within React.
 
 Begin work on database
 
