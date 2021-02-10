@@ -10,6 +10,7 @@ Below is a list of topics that the wiki has content covering separated by headin
 
 [Myren Mitchell](https://github.com/aaronkopplin/Metallic-Android/wiki/Myren-Mitchell's-Journal)
 
+***
 ### Documents and Organization
 [Prospectus](https://github.com/aaronkopplin/Metallic-Android/wiki/Prospectus)
 
@@ -19,5 +20,6 @@ Below is a list of topics that the wiki has content covering separated by headin
 
 [Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
 
+***
 ### Sprints
 will be populated as they are added
