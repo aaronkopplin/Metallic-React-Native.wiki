@@ -21,7 +21,10 @@ Working on Feasibility report with group
 ## 2/5/2021 (1.0 hours)
 Work on Feasibility presentation with group.
 
-## 2/9/2021 (1.25 hours)
+## 2/8/2021 (1.25 hours)
 Feasibility Presentations
 
-# Total: 13.25 hours
+## 2/10/2021 (1.75 hours)
+Regular group meeting and React Navigation tutorials
+
+# Total: 15 hours
