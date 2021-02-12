@@ -27,4 +27,7 @@ Feasibility Presentations
 ## 2/10/2021 (1.75 hours)
 Regular group meeting and React Navigation tutorials
 
-# Total: 15 hours
+## 2/12/2021 (3.0 hours)
+Worked with Josh on figuring through file separation in react.
+
+# Total: 18 hours
