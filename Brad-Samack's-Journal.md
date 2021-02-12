@@ -1,3 +1,4 @@
+## January
 ### 1/20/2021 (1.0 hour)
 First post of the development journal, and first group meeting today. Introductions with the group and discussion on the project as a whole.
 
@@ -12,22 +13,24 @@ Completed github refresher tutorial.
 
 Meeting with group finishing prospectus. | Setting up work for next steps in project progress. | Getting android studio to work with our code.
 
-## 2/1/2021 (2.5 hours)
+## February
+
+### 2/1/2021 (2.5 hours)
 Prospectus review meeting with professor | Organizing and formatting wiki (Adding Links to homepage for easy navigation and group meetings page) | Meeting with group | React native tutorial
 
-## 2/3/2021 (2.0 hours)
+### 2/3/2021 (2.0 hours)
 Working on Feasibility report with group
 
-## 2/5/2021 (1.0 hours)
+### 2/5/2021 (1.0 hours)
 Work on Feasibility presentation with group.
 
-## 2/8/2021 (1.25 hours)
+### 2/8/2021 (1.25 hours)
 Feasibility Presentations
 
-## 2/10/2021 (1.75 hours)
+### 2/10/2021 (1.75 hours)
 Regular group meeting and React Navigation tutorials
 
-## 2/12/2021 (3.0 hours)
+### 2/12/2021 (3.0 hours)
 Worked with Josh on figuring through file separation in react.
 
 # Total: 18 hours
