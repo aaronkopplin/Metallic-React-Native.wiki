@@ -40,5 +40,4 @@ Regular group meeting and React Navigation tutorials
 ### 2/12/2021 (3.0 hours)
 Worked with Josh on figuring through file separation in react.
 
-~## Week 5~
 # Total: 18 hours
