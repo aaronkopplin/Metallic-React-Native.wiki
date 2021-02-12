@@ -2,7 +2,7 @@
 [Week 2](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-2) |
 [Week 3](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-3) |
 [Week 4](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-4) |
-[Week 5](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-5)
+~[Week 5](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-5)~
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
@@ -40,5 +40,5 @@ Regular group meeting and React Navigation tutorials
 ### 2/12/2021 (3.0 hours)
 Worked with Josh on figuring through file separation in react.
 
-## Week 5
+~## Week 5~
 # Total: 18 hours
