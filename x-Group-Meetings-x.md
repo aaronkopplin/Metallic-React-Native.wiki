@@ -10,6 +10,7 @@ March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 
 ## 2/12/2021 | Friday partial-Meeting '9.5' @9:30am
 > Brad and Josh work on wire framing with react
+Separated screens in the app to work using their own individual .js files
 
 > Investigate potential to separate App.js into individual files so we can work separately.
 
