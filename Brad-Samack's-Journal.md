@@ -1,10 +1,16 @@
-## January
+[Week 1]
+[Week 2]
+[Week 3]
+[Week 4]
+
+## Week 1 (2 hours)
 ### 1/20/2021 (1.0 hour)
 First post of the development journal, and first group meeting today. Introductions with the group and discussion on the project as a whole.
 
 ### 1/22/2021 (1.0 hour)
 Meeting with professor to work out logistics and insight on direction. Also to show that dates start from that of the first entry and work their way down.
 
+## Week 2 (4.5 hours)
 ### 1/25/2021 (1.5 hours)
 Regular meeting with group. Introductions in terms of technical backgrounds and experiences we have had, also worked on beginning repository for android app and started work on the prospectus as a group.
 
@@ -13,8 +19,7 @@ Completed github refresher tutorial.
 
 Meeting with group finishing prospectus. | Setting up work for next steps in project progress. | Getting android studio to work with our code.
 
-## February
-
+## Week 3 (5.5 hours)
 ### 2/1/2021 (2.5 hours)
 Prospectus review meeting with professor | Organizing and formatting wiki (Adding Links to homepage for easy navigation and group meetings page) | Meeting with group | React native tutorial
 
@@ -24,6 +29,7 @@ Working on Feasibility report with group
 ### 2/5/2021 (1.0 hours)
 Work on Feasibility presentation with group.
 
+## Week 4 (6.0 hours)
 ### 2/8/2021 (1.25 hours)
 Feasibility Presentations
 
