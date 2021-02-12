@@ -20,6 +20,11 @@
 2.0 hr - Worked on mock ups for feasibility report
 ### 2/4/21 (1.5 hr)
 1.5 hr - Finished mock ups
-### 2/5/21 (1.0)
+### 2/5/21 (1.0 hr)
 1.0 hr - **Group meeting**
+### 2/10/21 (2.0 hr)  
+1.0 hr - **Group meeting**  
+1.0 hr - Learning React Native  
+### 2/11/21 (4.0 hr)  
+4.0 hr - Further learning React Native while creating the UI for the login screen  
 ## **Total: 19.0 hours**
