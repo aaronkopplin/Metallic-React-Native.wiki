@@ -1,6 +1,6 @@
-[Week 1](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-1)
-[Week 2](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-2)
-[Week 3](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-3)
+[Week 1](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-1) |
+[Week 2](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-2) |
+[Week 3](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-3) |
 [Week 4](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-4)
 
 ## Week 1
