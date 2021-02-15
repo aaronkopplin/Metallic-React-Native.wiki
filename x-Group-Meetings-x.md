@@ -5,7 +5,10 @@ February 22nd 2021 Sprint 1 due @5pm and Team Eval 3
 
 March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 
-## 2/15/2021 | Monday Meeting '10' Upcoming
+## 2/17/2021 | Wednesday Meeting '11' upcoming
+> Start Sprint report and reconvene on progress.
+
+## 2/15/2021 | Monday Meeting '10'
 > Reconvene on progress of app so far.
 
 Changed from MangoDB to Firebase for database with react-native
