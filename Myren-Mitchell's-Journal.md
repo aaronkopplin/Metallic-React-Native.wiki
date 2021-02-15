@@ -1,3 +1,4 @@
+## Week 1
 ### 1/19/2021 (1 hour)
 Completed refresher tutorial on Git
 
@@ -10,6 +11,7 @@ First team meeting; went over startup project goals
 ### 1/22/2021 (1 hour)
 Team meeting with our professor about project ideas
 
+## Week 2
 ### 1/25/2021 (1 hour)
 Update Android Studio and start experimenting with creating a test ap
 
@@ -22,6 +24,7 @@ Team meeting to finish writing prospectus
 ### 1/29/2021 (1 hour)
 Fixed license agreement error in Android Studio and started researching web3j
 
+## Week 3
 ### 2/1/2021 (2 hours)
 Prospectus meeting with our professor, we decided to switch our project to React Native instead of Android Studio. We then had a team meeting later that day to go over the changes with the new platform.
 
@@ -34,6 +37,7 @@ Started creating the presentation for the feasibility report
 ### 2/5/2021 (1 hour)
 Team meeting to wrap up work on the presentation
 
+## Week 4
 ### 2/8/2021 (1 hour)
 Gave Fesability presentation to the class
 
