@@ -8,6 +8,12 @@ March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 ## 2/15/2021 | Monday Meeting '10' Upcoming
 > Reconvene on progress of app so far.
 
+Changed from MangoDB to Firebase for database with react-native
+
+Laid out uml document for Flowcharting app navigation and features
+
+Setup basic account creation with Firebase | need to rewire and stylize login page.
+
 ## 2/12/2021 | Friday partial-Meeting '9.5' @9:30am
 > Brad and Josh work on wire framing with react
 
