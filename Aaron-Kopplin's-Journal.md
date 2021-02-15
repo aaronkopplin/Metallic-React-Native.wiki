@@ -22,5 +22,9 @@ finish feasability report
 present to class  
 **2/10/2021 (2 hours)**  
 define flow for app and begin working on database  
+**2/12/2021 (3 hours)**  
+investigate database options  
+**2/15/2021 (5 hours)**  
+set up firebase and connect to app. create new branch for firebase stuff  
 ***TOTAL***  
-21.5 hours   
+29.5 hours   
