@@ -8,7 +8,7 @@ Created my journal
 First team meeting; went over startup project goals
 
 ### 1/22/2021 (1 hour)
-Meeting with professor about project ideas
+Team meeting with our professor about project ideas
 
 ### 1/25/2021 (1 hour)
 Update Android Studio and start experimenting with creating a test ap
@@ -21,5 +21,26 @@ Team meeting to finish writing prospectus
 
 ### 1/29/2021 (1 hour)
 Fixed license agreement error in Android Studio and started researching web3j
+
+### 2/1/2021 (2 hours)
+Prospectus meeting with our professor, we decided to switch our project to React Native instead of Android Studio. We then had a team meeting later that day to go over the changes with the new platform.
+
+### 2/3/2021 (1 hour)
+Team meeting to work on the feasibility report
+
+### 2/4/2021 (1 hour)
+Started creating the presentation for the feasibility report
+
+### 2/5/2021 (1 hour)
+Team meeting to wrap up work on the presentation
+
+### 2/8/2021 (1 hour)
+Gave Fesability presentation to the class
+
+### 2/10/2021 (2 hours)
+Team meeting and we worked on getting started with React Native
+
+### 2/11/2021 (4 hours)
+Started programming the app's login screen
 
 # Total: 7.5 hours
