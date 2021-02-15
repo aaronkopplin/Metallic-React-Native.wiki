@@ -43,4 +43,4 @@ Team meeting and we worked on getting started with React Native
 ### 2/11/2021 (4 hours)
 Started programming the app's login screen
 
-# Total: 7.5 hours
+# Total: 19.5 hours
