@@ -48,7 +48,10 @@ Team meeting and we worked on getting started with React Native
 Started programming the app's login screen
 
 ## Week 5
-### 2/25/2021 (0.5 hours)
-Updated my journal entries
+### 2/15/2021 (1 hour)
+Updated my journal entries and had a team meeting
 
-# Total: 20 hours
+### 2/16/2021 (2 hours)
+Created sign-up page for the app and started formatting the account page.
+
+# Total: 22.5 hours
