@@ -47,4 +47,5 @@ Flowcharting app navigation and features with group | Setting up Firebase and gi
 ### 2/16/2021 (3.0 hours)
 React Native and Firebase tutorials.
 
-# Total: 23.5 hours
+### 2/17/2021 (2.5 hours)
+# Total: 26.0 hours
