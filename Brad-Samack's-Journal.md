@@ -44,4 +44,7 @@ Worked with Josh on figuring through file separation in react.
 ### 2/15/2021 (2.5 hours)
 Flowcharting app navigation and features with group | Setting up Firebase and git branching with group.
 
-# Total: 20.5 hours
+### 2/16/2021 (3.0 hours)
+React Native and Firebase tutorials.
+
+# Total: 23.5 hours
