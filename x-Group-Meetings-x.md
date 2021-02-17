@@ -17,7 +17,7 @@ Navigation between screens.
 
 Firebase sign in and arguments.
 
-###TODO:
+### TODO:
 Tab Navigation | Wireframing | Update Styles | Master styles sheet
 ## 2/15/2021 | Monday Meeting '10'
 > Reconvene on progress of app so far.
