@@ -33,4 +33,9 @@
 4.0 hr - Further learning React Native while creating the UI for the login screen  
 ### 2/11/21 (3.0 hr)  
 3.0 hr - Worked with Brad on creating more "screen" files for future development and getting the Navigation Stack working. 
-## **Total: 28.0 hours**
+# Week 5  
+### 2/15/21 (2.0 hr)  
+2.0 hr - **Group meeting** and working on app  
+### 2/17/21 (2.5 hr)  
+2.5 hr - **Group meeting** and working on app  
+## **Total: 32.5 hours**
