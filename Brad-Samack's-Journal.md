@@ -2,7 +2,8 @@
 [Week 2](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-2) |
 [Week 3](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-3) |
 [Week 4](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-4) |
-[Week 5](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-5)
+[Week 5](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-5) |
+[Week 6](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-6)
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
@@ -48,4 +49,11 @@ Flowcharting app navigation and features with group | Setting up Firebase and gi
 React Native and Firebase tutorials.
 
 ### 2/17/2021 (2.5 hours)
-# Total: 26.0 hours
+Team meeting. Working on firebase logic and planning,
+
+### 2/19/2021 (5.0 hours)
+Combining old styles with firebase code (2.0 hours)
+Team meeting to work on Sprint Report and dealing with Frustrating errors to get app to run on everyone's machine (3.0 hours)
+
+## Week 6
+# Total: 31.0 hours
