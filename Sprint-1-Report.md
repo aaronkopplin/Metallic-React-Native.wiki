@@ -20,6 +20,8 @@ Myren:
 ## Problems Encountered  
 Aaron: it was difficult to call the correct functions at the right times in the react native code to handle button presses. We also found it difficult to handle navigation, as react native seems to like 'magic' variables that are accessed through the context. the context is basically a set of global variables that are accessible within the namespace of the app. 
 
+Josh: Problems I encountered were generally related to not having a good understanding of certain aspects of React Native. Some of these problems include: general syntax of the code, nesting different navigation types (Stack navigation and Tab navigation) and getting them to work with each other, and figuring out how to style the different app components (Text, TextInput, View, TouchableOpacity, Button, etc.).  
+
 Myren: I had a lot of issues getting my computer to work with Visual Studio Code. Many times downloading and installing dependencies wasted a lot of time. My limited knowledge also made small additions to the app more difficult, but more familiar I get with our application and react native, the easier coding will become.
 
 ## Projected Progress  
