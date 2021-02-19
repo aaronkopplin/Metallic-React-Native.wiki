@@ -25,10 +25,14 @@ Myren: I had a lot of issues getting my computer to work with Visual Studio Code
 ## Projected Progress  
 Aaron: The goal was to allow users to create accounts and log in and out of the app. this was accomplished. 
 
+Myren:
+
 ## Update of Burndown Chart
 
 ## Teamwork Reflections  
 Aaron: The team seems to be very motivated and persistent. We have been making steady progress despite encountering road blocks. 
+
+Myren: 
 
 ## Conclusion  
 This sprint, we intended to create wireframes for the pages, which we had some difficulty with when handing navigation between the pages. We did end up creating the wireframes for the login, create account page, and recent chats page. We also made the database as well as added user account creation and authentication.
