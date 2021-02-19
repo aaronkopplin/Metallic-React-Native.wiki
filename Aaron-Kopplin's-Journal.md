@@ -26,6 +26,8 @@ define flow for app and begin working on database
 investigate database options  
 **Feb 15 (5.5 hours)**  
 set up firebase and connect to app. create new branch for firebase stuff  
+**Feb 17 (3 hours)**  
+connnect to app, log out and login  
   
 ***TOTAL***  
-30 hours   
+33 hours   
