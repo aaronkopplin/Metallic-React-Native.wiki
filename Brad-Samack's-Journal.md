@@ -53,6 +53,7 @@ Team meeting. Working on firebase logic and planning,
 
 ### 2/19/2021 (5.0 hours)
 Combining old styles with firebase code (2.0 hours)
+
 Team meeting to work on Sprint Report and dealing with Frustrating errors to get app to run on everyone's machine (3.0 hours)
 
 ## Week 6
