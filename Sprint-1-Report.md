@@ -13,19 +13,23 @@ Josh: I intended on further learning React Native along with being tasked with g
 Myren: I started the first sprint intending on researching more about react native and starting work on the front end of the app. I was tasked with wireframing and creating both the login and create account pages.
 
 ## Progress Reflection  
-Aaron: Creating the database required a new google account as well as adding the firebase credentials to the app to allow the app to write and read from the database. All of the pages of the app will need to talk to the database, but to get the app running, the priority was user account creation and authentication. We made use of react native state variables to handle logging in and out. Once a user is created we can see the account information of the user on the firebase console.
+Aaron: Creating the database required a new google account as well as adding the firebase credentials to the app to allow the app to write and read from the database. All of the pages of the app will need to talk to the database, but to get the app running, the priority was user account creation and authentication. We made use of react native state variables to handle logging in and out. Once a user is created we can see the account information of the user on the firebase console.  
+
+Josh: I am proud of what our group has been able to accomplish through the end of sprint 1, especially since we came into this project with limited knowledge of React Native, and we were able to get a good base to the project that will better help with development going forward. I did fall a little short since I wasn't able to get the payments page wireframed, but I feel that development will become smoother as we continue on into sprint 2 and further develop our React Native skills.
 
 Myren:
 
 ## Problems Encountered  
 Aaron: it was difficult to call the correct functions at the right times in the react native code to handle button presses. We also found it difficult to handle navigation, as react native seems to like 'magic' variables that are accessed through the context. the context is basically a set of global variables that are accessible within the namespace of the app. 
 
-Josh: Problems I encountered were generally related to not having a good understanding of certain aspects of React Native. Some of these problems include: general syntax of the code, nesting different navigation types (Stack navigation and Tab navigation) and getting them to work with each other, and figuring out how to style the different app components (Text, TextInput, View, TouchableOpacity, Button, etc.).  
+Josh: Problems I encountered were generally related to not having a good understanding of certain aspects of React Native. Some of these problems include: general syntax of the code, nesting different navigation types (Stack navigation and Tab navigation) and getting them to work with each other, and figuring out how to style the different app components (Text, TextInput, View, TouchableOpacity, Button, etc.). These problems did add on a decent amount of additional time needed to accomplish my assigned tasks, but it was a good use of time to encounter and overcome these problems as it will greatly benefit me on further development of our app.  
 
 Myren: I had a lot of issues getting my computer to work with Visual Studio Code. Many times downloading and installing dependencies wasted a lot of time. My limited knowledge also made small additions to the app more difficult, but more familiar I get with our application and react native, the easier coding will become.
 
 ## Projected Progress  
 Aaron: The goal was to allow users to create accounts and log in and out of the app. this was accomplished. 
+
+Josh: I believe that the currently set goals for the next sprint should easily be attainable pending any possible future roadblocks. Going forward, my schedule has lightened up quite a bit, so I am hoping to be able to complete more work than I was able to get done throughout the first sprint. For the next sprint  
 
 Myren:
 
@@ -33,6 +37,8 @@ Myren:
 
 ## Teamwork Reflections  
 Aaron: The team seems to be very motivated and persistent. We have been making steady progress despite encountering road blocks. 
+
+Josh: Having two, sometimes three, weekly team meetings is working well on getting the team caught up on what everyone has accomplished since the last meeting. This also allows us to set goals for each of us to accomplish by the next meeting, which helps with overall development progression on the app.
 
 Myren: 
 
