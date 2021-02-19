@@ -1,12 +1,25 @@
-## Description
-Listing of meetings and content that was discussed in those meetings. Also list next meeting dates and topics we expect to discuss along with things to have accomplished by that time.
+### Important Details
+- All meetings are @ 4pm unless otherwise stated.
+
 ### Important Upcoming Dates
 February 22nd 2021 Sprint 1 due @5pm and Team Eval 3
 
 March 8th 2021 Sprint 2 due @4pm and Team Eval 3
 
-## 2/19/2021 | Friday Meeting '12' upcoming @1pm
+## 2/22/2021 | Monday Meeting '13' upcoming
+> Wrap up any lingering details for Sprint 1 report
+> Begin Planning Sprint 2 goals and divide up tasks.
+
+## 2/19/2021 | Friday Meeting '12'
 > Start Sprint report
+
+Began working on sprint report
+
+Arron and Josh worked on beginning wireframing of app with more screens
+
+Brad and Myren solved issues that prevented the app to run on their machines periodically.
+
+Zenhub practice and realization of burndown chart. ~whups~
 
 ## 2/17/2021 | Wednesday Meeting '11'
 > Reconvene on progress and next steps
