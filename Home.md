@@ -19,4 +19,4 @@
 [Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
 
 ## Sprints
-will be populated as they are added
+[Sprint 1](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-1-Report)
