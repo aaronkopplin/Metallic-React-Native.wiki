@@ -43,4 +43,5 @@
 ### 2/19/21 (3.0 hr)  
 1.0 hr - **Group meeting** and work on sprint 1 document  
 2.0 hr - Work on app and got the nested tab navigation within a stack navigation working. Also worked on a few other misc. things in the app.  
+# Week 6  
 ## **Total: 37.5 hours**
