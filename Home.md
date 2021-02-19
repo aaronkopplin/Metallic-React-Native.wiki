@@ -1,5 +1,8 @@
 ### Welcome to the Metallic wiki!
 
+## Sprints
+[Sprint 1](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-1-Report)
+
 ## Journals
 [Aaron Kopplin](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
 
@@ -17,6 +20,3 @@
 [Feasibility Presentation](https://docs.google.com/presentation/d/1l7aegvNbPYmBN6hjbhYjNLbou9X_h9B3GzVCnCvsxbk/edit)
 
 [Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
-
-## Sprints
-[Sprint 1](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-1-Report)
