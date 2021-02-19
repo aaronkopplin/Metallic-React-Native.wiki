@@ -40,8 +40,8 @@
 2.5 hr - **Group meeting** and working on app  
 ### 2/18/21 (2.0 hr)  
 2.0 hr - Tried to figure out how to get nested tab navigation within a stack navigation.  
-### 2/19/21 (3.0 hr)  
-1.0 hr - **Group meeting** and work on sprint 1 document  
+### 2/19/21 (4.0 hr)  
+2.0 hr - **Group meeting** and work on sprint 1 document  
 2.0 hr - Work on app and got the nested tab navigation within a stack navigation working. Also worked on a few other misc. things in the app.  
 # Week 6  
-## **Total: 37.5 hours**
+## **Total: 38.5 hours**
