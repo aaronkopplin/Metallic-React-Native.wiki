@@ -54,4 +54,10 @@ Updated my journal entries and had a team meeting
 ### 2/16/2021 (2 hours)
 Created sign-up page for the app and started formatting the account page.
 
-# Total: 22.5 hours
+### 2/17/2021 (2 hours)
+Team work time on the app.
+
+### 2/18/2021 (1 hour)
+Created a global style sheet for the app.
+
+# Total: 25.5 hours
