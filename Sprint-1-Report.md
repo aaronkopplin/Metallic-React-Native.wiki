@@ -8,7 +8,7 @@ Aaron: I intended to find a good database solution, as well as create the databa
 
 Brad's goals for the sprint...
 
-Josh's goals for the sprint...
+Josh: I intended on further learning React Native along with being tasked with getting the navigation between the different screens working as well as wireframing the payments screen.  
 
 Myren: I started the first sprint intending on researching more about react native and starting work on the front end of the app. I was tasked with wireframing and creating both the login and create account pages.
 
