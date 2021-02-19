@@ -4,7 +4,7 @@ Prepared By: Aaron Kopplin, Brad Samack, Josh Hubbard, Myren Mitchell
 
 Team Metallic started this sprint with the goal of wireframing our app's main pages and connecting firebase to react native.
 
-Aaron's goals for the sprint...
+Aaron: I intended to find a good database solution, as well as create the database, and to allow the app to create and authenticate users. 
 
 Brad's goals for the sprint...
 
@@ -12,14 +12,19 @@ Josh's goals for the sprint...
 
 Myren's goals for the sprint...
 
-## Progress Reflection
+## Progress Reflection  
+Aaron: Creating the database required a new google account as well as adding the firebase credentials to the app to allow the app to write and read from the database. All of the pages of the app will need to talk to the database, but to get the app running, the priority was user account creation and authentication. We made use of react native state variables to handle logging in and out. Once a user is created we can see the account information of the user on the firebase console.
 
-## Problems Encountered
+## Problems Encountered  
+Aaron: it was difficult to call the correct functions at the right times in the react native code to handle button presses. We also found it difficult to handle navigation, as react native seems to like 'magic' variables that are accessed through the context. the context is basically a set of global variables that are accessible within the namespace of the app. 
 
-## Projected Progress
+## Projected Progress  
+Aaron: The goal was to allow users to create accounts and log in and out of the app. this was accomplished. 
 
 ## Update of Burndown Chart
 
-## Teamwork Reflections
+## Teamwork Reflections  
+Aaron: The team seems to be very motivated and persistent. We have been making steady progress despite encountering road blocks. 
 
-## Conclusion
+## Conclusion  
+This sprint, we intended to create wireframes for the pages, which we had some difficulty with when handing navigation between the pages. We did end up creating the wireframes for the login, create account page, and recent chats page. We also made the database as well as added user account creation and authentication.
