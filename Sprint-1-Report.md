@@ -31,7 +31,7 @@ Aaron: The goal was to allow users to create accounts and log in and out of the 
 
 Josh: I believe that the currently set goals for the next sprint should easily be attainable pending any possible future roadblocks. Going forward, my schedule has lightened up quite a bit, so I am hoping to be able to complete more work than I was able to get done throughout the first sprint. For the next sprint  
 
-Myren: We were able to successfully create the base screens for our app this sprint.
+Myren: We were able to successfully create the base screens for our app this sprint. Even though we did not hit our goals for this sprint, now that we have the base app created we will do a better job of achieving progress in a timely manner.
 
 ## Update of Burndown Chart
 
@@ -40,7 +40,7 @@ Aaron: The team seems to be very motivated and persistent. We have been making s
 
 Josh: Having two, sometimes three, weekly team meetings is working well on getting the team caught up on what everyone has accomplished since the last meeting. This also allows us to set goals for each of us to accomplish by the next meeting, which helps with overall development progression on the app.
 
-Myren: 
+Myren: I have been extremely grateful to my teammates for taking the time to help me troubleshoot issues with my computer and help me understand the software development process. Everyone is great at communicating and I like how we meet several times a week to work on the project together.
 
 ## Conclusion  
 This sprint, we intended to create wireframes for the pages, which we had some difficulty with when handing navigation between the pages. We did end up creating the wireframes for the login, create account page, and recent chats page. We also made the database as well as added user account creation and authentication.
