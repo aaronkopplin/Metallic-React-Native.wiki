@@ -60,4 +60,7 @@ Team work time on the app.
 ### 2/18/2021 (1 hour)
 Created a global style sheet for the app.
 
-# Total: 25.5 hours
+### 2/19/2021 (3 hours)
+Team meeting to write Sprint 1 report and work on fixing bugs.
+
+# Total: 28.5 hours
