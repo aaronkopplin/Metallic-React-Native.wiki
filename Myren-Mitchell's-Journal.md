@@ -63,4 +63,7 @@ Created a global style sheet for the app.
 ### 2/19/2021 (3 hours)
 Team meeting to write Sprint 1 report and work on fixing bugs.
 
-# Total: 28.5 hours
+### 2/20/2021 (1 hour)
+Finished implemented in the global style sheet
+
+# Total: 29.5 hours
