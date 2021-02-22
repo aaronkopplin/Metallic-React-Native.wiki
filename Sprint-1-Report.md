@@ -35,7 +35,7 @@ Aaron: The goal was to allow users to create accounts and log in and out of the 
 
 In light of what he feels was a slow start Brad intends to add more velocity into his work going forward. With the knowledge he has learned from the past sprint he is finding it more manageable and easier to make changes within the code.
  
-Josh: I believe that the currently set goals for the next sprint should easily be attainable pending any possible future roadblocks. Going forward, my schedule has lightened up quite a bit, so I am hoping to be able to complete more work than I was able to get done throughout the first sprint. For the next sprint  
+Josh believes that the currently set goals for the next sprint should easily be attainable pending any possible future roadblocks. Going forward, his schedule has lightened up quite a bit, so he is hoping to be able to complete more work than was able to get done throughout the first sprint.
 
 Myren: We were able to successfully create the base screens for our app this sprint. Even though we did not hit our goals for this sprint, now that we have the base app created we will do a better job of achieving progress in a timely manner.
 
