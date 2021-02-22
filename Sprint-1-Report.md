@@ -49,7 +49,8 @@ Issues Modified / Migrated over for sprint 2:
 
 Issues Created for Sprint 2:
 - Create Accounts for Users
-- 
+- Test Web3js
+- Store, retrieve, and display information on the Account page
 
 More will be added as needed.
 
