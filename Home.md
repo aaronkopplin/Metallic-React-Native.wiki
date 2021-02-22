@@ -10,13 +10,13 @@
 [Sprint 1 Report](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-1-Report)
 
 ## Journals
-[Aaron Kopplin](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
+[Aaron Kopplin's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
 
-[Brad Samack](https://github.com/aaronkopplin/Metallic-Android/wiki/Brad-Samack's-Journal)
+[Brad Samack's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Brad-Samack's-Journal)
 
-[Josh Hubbard](https://github.com/aaronkopplin/Metallic-Android/wiki/Josh-Hubbard's-Journal)
+[Josh Hubbard's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Josh-Hubbard's-Journal)
 
-[Myren Mitchell](https://github.com/aaronkopplin/Metallic-Android/wiki/Myren-Mitchell's-Journal)
+[Myren Mitchell's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Myren-Mitchell's-Journal)
 
 ## Organization
 [Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
