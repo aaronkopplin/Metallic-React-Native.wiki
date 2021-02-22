@@ -37,7 +37,7 @@ In light of what he feels was a slow start Brad intends to add more velocity int
  
 Josh believes that the currently set goals for the next sprint should easily be attainable pending any possible future roadblocks. Going forward, his schedule has lightened up quite a bit, so he is hoping to be able to complete more work than was able to get done throughout the first sprint.
 
-Myren: We were able to successfully create the base screens for our app this sprint. Even though we did not hit our goals for this sprint, now that we have the base app created we will do a better job of achieving progress in a timely manner.
+We were able to successfully create the base screens for our app this sprint. Myren believes that even though we did not hit our goals for this sprint, now that we have the base app created we will do a better job of achieving progress in a timely manner.
 
 ## Update of Burndown Chart
 ![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Sprint%201%20Burndown%20Chart.png)
