@@ -57,4 +57,8 @@ Combining old styles with firebase code (2.0 hours)
 Team meeting to work on Sprint Report and dealing with Frustrating errors to get app to run on everyone's machine (3.0 hours)
 
 ## Week 6
-# Total: 31.0 hours
+### 2/22/2021 (1.5 hours)
+Worked on the Sprint report. Adding my areas and editing wording for some areas then adding the burndown chart section. (1.5 hours)
+
+
+# Total: 32.5 hours
