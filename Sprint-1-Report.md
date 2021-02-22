@@ -44,7 +44,7 @@ Myren: We were able to successfully create the base screens for our app this spr
 The burndown chart currently is a bit inaccurate. For some of the issues we solved them a few days prior to registering them on the Zenhub. We also haven't estimated the amount of work for everything quite yet. This being the first sprint we focused more on learning our software tools and familiarizing ourselves with the code, so we also felt it a little weird including a React Native training issue. The current list of issues we also had laid out were overall too vague a topic to put as **The** tasks to be working on. Based on our progress so far and past experience this sprint we feel that creating more focused issues and assigning them will be much more fluid and easy to manage going forward.
 
 Issues Modified / Migrated over for sprint 2:
-- Wireframe Contacts/Payment History Page -> Wireframe Account Page
+- Wireframe Contacts/Payment History Page -> Wireframe My-Account Page / Wireframe User-Account Page
 - Wireframe Payments Page | S1
 - ???
 
