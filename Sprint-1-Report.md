@@ -46,10 +46,10 @@ The burndown chart currently is a bit inaccurate. For some of the issues we solv
 Issues Modified / Migrated over for sprint 2:
 - Wireframe Contacts/Payment History Page -> Wireframe Account Page
 - Wireframe Payments Page | S1
--???
+- ???
 
 Issues Created for Sprint 2:
--???
+- ???
 
 ## Teamwork Reflections  
 Aaron: The team seems to be very motivated and persistent. We have been making steady progress despite encountering road blocks. 
