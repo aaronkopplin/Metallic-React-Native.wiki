@@ -31,7 +31,7 @@ Problems Josh encountered were generally related to not having a good understand
 Myren had a lot of issues getting their computer to work with Visual Studio Code. Many times downloading and installing dependencies wasted a lot of time. Their limited knowledge also made small additions to the app more difficult, but the more familiar they get with our application and react native, the easier coding will become.
 
 ## Projected Progress  
-Aaron: The goal was to allow users to create accounts and log in and out of the app. this was accomplished. 
+The goal was to allow users to create accounts and log in and out of the app. This was accomplished. Going forward Aaron has to work on adding the database support that will allow for all of the intended functionality, including user profiles and data. 
 
 In light of what he feels was a slow start Brad intends to add more velocity into his work going forward. With the knowledge he has learned from the past sprint he is finding it more manageable and easier to make changes within the code.
  
