@@ -40,7 +40,7 @@ Josh: I believe that the currently set goals for the next sprint should easily b
 Myren: We were able to successfully create the base screens for our app this sprint. Even though we did not hit our goals for this sprint, now that we have the base app created we will do a better job of achieving progress in a timely manner.
 
 ## Update of Burndown Chart
-
+![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native#workspaces/metallic-6008b74ba0615b0012df083d/reports/burndown?milestoneId=6454015)
 ## Teamwork Reflections  
 Aaron: The team seems to be very motivated and persistent. We have been making steady progress despite encountering road blocks. 
 
