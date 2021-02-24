@@ -2,11 +2,19 @@
 - All meetings are @ 4pm unless otherwise stated.
 
 ### Important Upcoming Dates
-February 22nd 2021 Sprint 1 due @5pm and Team Eval 3
+March 8th 2021 Sprint 2 due @4pm and Team Eval 3 | In person class meeting
 
-March 8th 2021 Sprint 2 due @4pm and Team Eval 3
+## 3/01/2021 | Monday Meeting '15'
+> Reconvene on progress
 
-## 2/22/2021 | Monday Meeting '13' upcoming
+## 2/24/2021 | Wednesday Meeting '14'
+> Continue Progress on Sprint 2
+
+Further progress on Zenhub for estimates and tasks
+
+Divy up areas to be worked on.
+
+## 2/22/2021 | Monday Meeting '13'
 > Wrap up any lingering details for Sprint 1 report
 > Begin Planning Sprint 2 goals and divide up tasks.
 
