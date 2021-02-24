@@ -66,4 +66,13 @@ Team meeting to write Sprint 1 report and work on fixing bugs.
 ### 2/20/2021 (1 hour)
 Finished implemented in the global style sheet
 
-# Total: 29.5 hours
+## Week 6
+### 2/22/2021 (2 hours)
+Team meeting to finish Sprint 1 report
+
+### 2/23/2021 (0.5 hours)
+Finished moving all style sheets into the masterStyles file
+
+### 3/24/2021
+
+# Total: 32 hours
