@@ -49,6 +49,6 @@
 1.0 hr - Worked on app  
 ### 2/24/21 (5.5 hr)  
 2.0 hr - Basic styling of the background, headers, and tab bars for all screens  
-1.0 hr - **Group meeting**
+1.0 hr - **Group meeting**  
 2.5 hr - Working on / troubleshooting some stuff in the project
 ## **Total: 46.0 hours**
