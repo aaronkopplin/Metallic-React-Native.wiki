@@ -73,6 +73,7 @@ Team meeting to finish Sprint 1 report
 ### 2/23/2021 (0.5 hours)
 Finished moving all style sheets into the masterStyles file
 
-### 3/24/2021
+### 3/24/2021 (2 hours)
+Team meeting to divide up work for the next sprint
 
-# Total: 32 hours
+# Total: 34 hours
