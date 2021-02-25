@@ -64,7 +64,9 @@ Finishing up sprint 1 release for report with group. (1.0 hours)
 
 Trying to work through errors with app. (1.0 hours)
 
-### 2/24/2021 (2.0 hours)
+### 2/24/2021 (3.5 hours)
 Meeting with group (2.0 hours)
 
-# Total: 36.5 hours
+Work on Database stuff and app issues. (1.5 hours)
+
+# Total: 38.0 hours
