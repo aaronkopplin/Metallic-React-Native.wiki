@@ -76,4 +76,10 @@ Finished moving all style sheets into the masterStyles file
 ### 3/24/2021 (2 hours)
 Team meeting to divide up work for the next sprint
 
-# Total: 34 hours
+### 3/25/2021 (0.5 hours)
+Began work on creating the MyAccount screen.
+
+### 3/27/2021 (2 hours)
+Finished styling the MyAccount screen.
+
+# Total: 36.5 hours
