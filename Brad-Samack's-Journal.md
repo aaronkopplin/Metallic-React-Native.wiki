@@ -74,7 +74,11 @@ Work on Database stuff and app issues. (1.5 hours)
 Worked with Josh trying to figure out how to get information from Firebase to a usable format in the app.
 
 ## Week 7
-### 3/1/2021 (2.0 hours)
-More trouble shooting how to get information from within the Firebase database. Finally found a solution to present it to the screen on the app.
+### 3/1/2021 (3.0 hours)
+More trouble shooting how to get information from within the Firebase database. Finally found a solution to present it to the screen on the app (2.0 hours).
+
+updating and adding documentation to wiki and Zen hub (1.0 hours).
+
+
 
 # Total: 42.0 hours
