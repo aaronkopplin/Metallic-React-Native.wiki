@@ -79,6 +79,4 @@ More trouble shooting how to get information from within the Firebase database. 
 
 updating and adding documentation to wiki and Zen hub (1.0 hours).
 
-
-
-# Total: 42.0 hours
+# Total: 43.0 hours
