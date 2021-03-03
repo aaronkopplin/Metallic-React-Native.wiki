@@ -10,10 +10,6 @@ Prepared By: Aaron Kopplin, Brad Samack, Josh Hubbard, Myren Mitchell
 
 ## Update of Burndown Chart
 
-Issues Modified / Migrated over for sprint 3:
-Issues Created for Sprint 3:
-
-
 ## Teamwork Reflections  
 
 ## Conclusion  
