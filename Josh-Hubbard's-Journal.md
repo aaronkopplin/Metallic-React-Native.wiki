@@ -54,6 +54,10 @@
 ### 2/25/21 (2.0 hr)  
 2.0 hr - Worked with Brad to figure out how to retrieve all user info from the database  
 # Week 7  
-### 3/1/21 ()  
+### 3/1/21 (2.0 hr)  
+0.5 hr - **Group meeting**  
+1.5 hr - Work on other user page 
+### 3/2/21 (4.0 hr)  
+4.0 hr - Work on being able to search for other users and navigate to their page
 
-## **Total: 48.0 hours**
+## **Total: 54.0 hours**
