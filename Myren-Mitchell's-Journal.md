@@ -82,4 +82,10 @@ Began work on creating the MyAccount screen.
 ### 3/27/2021 (2 hours)
 Finished styling the MyAccount screen.
 
-# Total: 36.5 hours
+## Week 7
+### 3/1/2021 (1.5 hours)
+Team meeting to go over work for the upcomming week
+
+### 3/3/2021
+
+# Total: 38 hours
