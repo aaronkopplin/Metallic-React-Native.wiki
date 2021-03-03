@@ -27,7 +27,15 @@ investigate database options
 **Feb 15 (5.5 hours)**  
 set up firebase and connect to app. create new branch for firebase stuff  
 **Feb 17 (3 hours)**  
-connnect to app, log out and login  
+connect to app, log out and login  
+**Feb 22 (2 hours)**  
+submitted sprint 1  
+**Feb 24 (4 hours)**  
+working on web3, discuss workitems/ issues    
+**mar 1 (4 hours)**  
+research async storage start writing code  
+**mar 3 (3 hours)**  
+implement async storage, create account and make persistent for user  
   
 ***TOTAL***  
-33 hours   
+46 hours   
