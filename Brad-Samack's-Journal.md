@@ -81,4 +81,7 @@ updating and adding documentation to wiki and Zen hub (1.0 hours).
 
 Meeting with Group on sprint progress and working through project structure tasks (2.0 hours).
 
-# Total: 45.0 hours
+### 3/3/2021 (2.25 hours)
+Team meeting and beginning work on Sprint 2 report.
+
+# Total: 47.25 hours
