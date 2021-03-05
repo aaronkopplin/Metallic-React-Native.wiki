@@ -58,6 +58,11 @@
 0.5 hr - **Group meeting**  
 1.5 hr - Work on other user page 
 ### 3/2/21 (4.0 hr)  
-4.0 hr - Work on being able to search for other users and navigate to their page
+4.0 hr - Work on being able to search for other users and navigate to their page  
+### 3/3/21 (3.0 hr)  
+1.0 hr - **Group meeting** and start sprint 2 report  
+2.0 hr - Got page navigation and data passing between user search and corresponding user's page working  
+### 3/4/21 ()  
+0.0 hr - Work on user search functionality
 
-## **Total: 54.0 hours**
+## **Total: 57.0 hours**
