@@ -89,6 +89,10 @@ Team meeting to go over work for the upcomming week
 ### 3/3/2021 (2 hours)
 Started working on the sprint 2 presentation and had a team meeting.
 
-### 3/4/2021 ( )
+### 3/4/2021 (1 hour)
+Continued work on the sprint 2 presentation
 
-# Total: 40 hours
+### 3/5/2021 (2 hours)
+Began work on styling the recent chats and contacts screens
+
+# Total: 43 hours
