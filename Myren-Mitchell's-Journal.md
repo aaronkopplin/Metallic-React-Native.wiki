@@ -86,6 +86,9 @@ Finished styling the MyAccount screen.
 ### 3/1/2021 (1.5 hours)
 Team meeting to go over work for the upcomming week
 
-### 3/3/2021
+### 3/3/2021 (2 hours)
+Started working on the sprint 2 presentation and had a team meeting.
 
-# Total: 38 hours
+### 3/4/2021 ( )
+
+# Total: 40 hours
