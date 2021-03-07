@@ -14,10 +14,12 @@ Myren did not run into any large problems this sprint, instead, they spent most 
 
 ## Projected Progress  
 
-
+In this sprint, we were able to start connecting the app to our database, making the screens use the user's individual data. Myren believes that moving into the next sprint they will be able to finish the Recent Chats page that they started on this sprint.
 
 ## Update of Burndown Chart
 
 ## Teamwork Reflections  
+
+With this last sprint, Myren believes that the team is still doing a great job of commmunicating with each other. It is easy to get ahold of team members when needed, and they are all extremely helpful.
 
 ## Conclusion  
