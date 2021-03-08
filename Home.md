@@ -7,7 +7,7 @@
 
 [Sprint 1 Report](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-1-Report)
 
-[Sprint 2 Report](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-2-Report)
+[Sprint 2 Presentation](https://docs.google.com/presentation/d/1BvHa5W69MX-BpaIFpvsQxx-Gh-9R2hQbWDJZg6CxT2k/edit?usp=sharing)
 
 ## Journals
 [Aaron's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
