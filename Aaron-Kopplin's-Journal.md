@@ -36,6 +36,10 @@ working on web3, discuss workitems/ issues
 research async storage start writing code  
 **mar 3 (3 hours)**  
 implement async storage, create account and make persistent for user  
+**mar 5 (2 hours)**  
+Attempt to get web3 working on android to no avail  
+**mar 7 (2 hours)**  
+Migrate to Ethers JS    
   
 ***TOTAL***  
-46 hours   
+50 hours   
