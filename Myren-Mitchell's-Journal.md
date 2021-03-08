@@ -95,4 +95,8 @@ Continued work on the sprint 2 presentation
 ### 3/5/2021 (2 hours)
 Began work on styling the recent chats and contacts screens
 
+## Week 8
+
+### 3/8/2021 ()
+
 # Total: 43 hours
