@@ -62,8 +62,13 @@
 ### 3/3/21 (3.0 hr)  
 1.0 hr - **Group meeting** and start sprint 2 report  
 2.0 hr - Got page navigation and data passing between user search and corresponding user's page working  
-### 3/5/21 (2.0 hr)  
-1.0 hr - Work on user search functionality
-2.0 hr - Styling changes to the user search screen and the two account screens
+### 3/5/21 (3.0 hr)  
+1.0 hr - Work on user search functionality  
+2.0 hr - Styling changes to the user search screen and the two account screens  
+# Week 8  
+# Week 9  
+# Week 10  
+# Week 11  
+# Week 12   
 
 ## **Total: 60.0 hours**
