@@ -97,6 +97,10 @@ Began work on styling the recent chats and contacts screens
 
 ## Week 8
 
-### 3/8/2021 ()
+### 3/8/2021 (2 hours)
+Team meeting to finish up preparations for the Sprint 2 presentation.
 
-# Total: 43 hours
+### 3/9/2021 (0.5 hours)
+Made more updates to Recent Chats screen.
+
+# Total: 45.5 hours
