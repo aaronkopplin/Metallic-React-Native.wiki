@@ -66,9 +66,13 @@
 1.0 hr - Work on user search functionality  
 2.0 hr - Styling changes to the user search screen and the two account screens  
 # Week 8  
+### 3/8/21 (2.0 hr)  
+2.0 hr - **Group meeting** to finish up sprint 2 presentation  
+### 3/9/21 (2.0 hr)  
+2.0 hr - Basic styling and functionality for payment screen
 # Week 9  
 # Week 10  
 # Week 11  
 # Week 12   
 
-## **Total: 60.0 hours**
+## **Total: 64.0 hours**
