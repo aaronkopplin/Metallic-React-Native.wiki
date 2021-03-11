@@ -2,8 +2,8 @@
 - All meetings are @ 4pm unless otherwise stated.
 
 ### Important Upcoming Dates
-March 22nd 2021 Sprint 3 report due @5pm
-April 5th 2021 Sprint 4 presentation due @4pm | In person on Wednesday (5/7)
+- March 22nd 2021 Sprint 3 report due @5pm
+- April 5th 2021 Sprint 4 presentation due @4pm | In person on Wednesday (5/7)
 
 ## 3/12/2021 | Friday Meeting '18' @ 9am
 > See what's up
