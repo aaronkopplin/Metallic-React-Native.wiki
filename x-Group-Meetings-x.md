@@ -4,6 +4,9 @@
 ### Important Upcoming Dates
 March 8th 2021 Sprint 2 due @4pm and Team Eval 3 | In person class meeting
 
+## 3/12/2021 | Friday Meeting '18' @9am
+> See what's up
+
 ## 3/08/2021 | Monday in Class '17'
 > Sprint 2 Class Presentation
 
