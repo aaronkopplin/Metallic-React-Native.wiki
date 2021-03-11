@@ -1,4 +1,3 @@
-### Important Details
 **All meetings are @ 4pm unless otherwise stated.**
 
 ### Important Upcoming Dates
