@@ -1,5 +1,5 @@
 ### Important Details
-- All meetings are @ 4pm unless otherwise stated.
+**All meetings are @ 4pm unless otherwise stated.**
 
 ### Important Upcoming Dates
 - March 22nd 2021 Sprint 3 report due @5pm
