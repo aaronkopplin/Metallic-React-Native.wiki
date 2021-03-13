@@ -71,13 +71,13 @@
 ### 3/9/21 (2.0 hr)  
 2.0 hr - Basic styling and functionality for payment screen
 ### 3/11/21 (2.0 hr)  
-2.0 hr - Work on payments screen  
+2.0 hr - Work on payments screen (layout)  
 ### 3/12/21 (3.5 hr)  
 0.5 hr - Fix user search functionality with Aaron  
-3.0 hr - Work on payments screen  
+3.0 hr - Work on payments screen (layout and functionality)  
 # Week 9  
 # Week 10  
 # Week 11  
 # Week 12   
 
-## **Total: 64.0 hours**
+## **Total: 69.5 hours**
