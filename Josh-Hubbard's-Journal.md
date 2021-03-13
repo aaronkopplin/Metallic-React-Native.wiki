@@ -70,6 +70,11 @@
 2.0 hr - **Group meeting** to finish up sprint 2 presentation  
 ### 3/9/21 (2.0 hr)  
 2.0 hr - Basic styling and functionality for payment screen
+### 3/11/21 (2.0 hr)  
+2.0 hr - Work on payments screen  
+### 3/12/21 (3.5 hr)  
+0.5 hr - Fix user search functionality with Aaron  
+3.0 hr - Work on payments screen  
 # Week 9  
 # Week 10  
 # Week 11  
