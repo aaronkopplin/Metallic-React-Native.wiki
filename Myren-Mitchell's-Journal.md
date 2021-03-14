@@ -103,4 +103,13 @@ Team meeting to finish up preparations for the Sprint 2 presentation.
 ### 3/9/2021 (0.5 hours)
 Made more updates to Recent Chats screen.
 
-# Total: 45.5 hours
+### 3/10/2021 (1.5 hours)
+Worked with Brad on using Firebase.
+
+### 3/11/2021 (1 hour)
+Team meeting to go over our progress for the week.
+
+### 3/12/2021 (1.5 hours)
+Worked on allowing users to change their profile photo.
+
+# Total: 49.5 hours
