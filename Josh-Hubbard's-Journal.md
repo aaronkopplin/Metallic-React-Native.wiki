@@ -73,11 +73,13 @@
 ### 3/11/21 (2.0 hr)  
 2.0 hr - Work on payments screen (layout)  
 ### 3/12/21 (3.5 hr)  
-0.5 hr - Fix user search functionality with Aaron  
+0.5 hr - **Group meeting** and fix user search functionality with Aaron  
 3.0 hr - Work on payments screen (layout and functionality)  
+### 3/13/21 (0.5 hr)  
+0.5 hr - Added alert confirmation when trying to send full balance from payment screen
 # Week 9  
 # Week 10  
 # Week 11  
 # Week 12   
 
-## **Total: 69.5 hours**
+## **Total: 70 hours**
