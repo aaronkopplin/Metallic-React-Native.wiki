@@ -76,10 +76,14 @@
 0.5 hr - **Group meeting** and fix user search functionality with Aaron  
 3.0 hr - Work on payments screen (layout and functionality)  
 ### 3/13/21 (0.5 hr)  
-0.5 hr - Added alert confirmation when trying to send full balance from payment screen
+0.5 hr - Added alert confirmation when trying to send full balance from payment screen  
+### 3/14/21 (3.0 hr)  
+0.5 hr - Attempted to get message sending working, but had to scrap  
+1.5 hr - Payment screen layout wireframing placeholder for where the chat will be and adding a memo text input  
+1.0 hr - Added send/request confirmation when trying to send/request ETH  
 # Week 9  
 # Week 10  
 # Week 11  
 # Week 12   
 
-## **Total: 70 hours**
+## **Total: 73 hours**
