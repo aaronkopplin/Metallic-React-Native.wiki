@@ -40,6 +40,11 @@ implement async storage, create account and make persistent for user
 Attempt to get web3 working on android to no avail  
 **mar 7 (2 hours)**  
 Migrate to Ethers JS    
-  
+**mar 8 (2 hours)**  
+work on presentation  
+**mar 12 (2 hours) **  
+work on ethers js  
+**mar 15 (2.5 hours)**  
+account details  
 ***TOTAL***  
-50 hours   
+56.5 hours   
