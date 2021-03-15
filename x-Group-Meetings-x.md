@@ -4,6 +4,12 @@
 - March 22nd 2021 Sprint 3 report due @5pm
 - April 5th 2021 Sprint 4 presentation due @4pm | In person on Wednesday (5/7)
 
+## 3/17/2021 | Wednesday Meeting '20'
+> Sprint 3 report work time
+
+## 3/15/2021 | Monday Meeting '19'
+> Reconvene on progress
+
 ## 3/12/2021 | Friday Meeting '18' @ 9am
 > See what's up
 
