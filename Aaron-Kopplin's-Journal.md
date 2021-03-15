@@ -42,7 +42,7 @@ Attempt to get web3 working on android to no avail
 Migrate to Ethers JS    
 **mar 8 (2 hours)**  
 work on presentation  
-**mar 12 (2 hours) **  
+**mar 12 (2 hours)**  
 work on ethers js  
 **mar 15 (2.5 hours)**  
 account details  
