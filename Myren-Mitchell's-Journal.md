@@ -112,4 +112,9 @@ Team meeting to go over our progress for the week.
 ### 3/12/2021 (1.5 hours)
 Worked on allowing users to change their profile photo.
 
-# Total: 49.5 hours
+## Week 9
+
+### 3/15/2021 (1 hour)
+Team meeting to go over work for the week and work time on saving photos to Firebase Storage.
+
+# Total: 50.5 hours
