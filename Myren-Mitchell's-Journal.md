@@ -117,4 +117,7 @@ Worked on allowing users to change their profile photo.
 ### 3/15/2021 (1 hour)
 Team meeting to go over work for the week and work time on saving photos to Firebase Storage.
 
-# Total: 50.5 hours
+### 3/16/2021 (1 hour)
+Got the image picker working on web and mobile.
+
+# Total: 51.5 hours
