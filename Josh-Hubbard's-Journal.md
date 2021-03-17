@@ -86,9 +86,11 @@
 0.5 hr - **Group meeting**  
 2.0 hr - Work on payment screen and other misc stuff  
 ### 3/16/21 (1.0 hr)  
-1.0 hr - Clean up code and formatting for User Search Screen and Payment Screen 
+1.0 hr - Clean up code and formatting for User Search Screen and Payment Screen  
+### 3/17/21 (2.5 hr)  
+2.5 hr - **Group meeting** and working on misc things on the payment screen and helping with contacts screen  
 # Week 10  
 # Week 11  
 # Week 12   
 
-## **Total: 76.5 hours**
+## **Total: 79 hours**
