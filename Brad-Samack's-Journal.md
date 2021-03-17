@@ -5,7 +5,8 @@
 [Week 5](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-5) |
 [Week 6](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-6) |
 [Week 7](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-7) |
-[Week 8](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-8)
+[Week 8](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-8) |
+[Week 9](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-9)
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
@@ -92,4 +93,12 @@ Presentations on sprint 2
 ### 3/11/2021 (1.0 hours)
 Firebase storage setup with Myren
 
-# Total: 50.25 hours
+## Week 9
+### 3/15/2021 (2.5 hours)
+Meeting with Group
+
+Work on contacts integration with database (2.0 hours)
+
+### 3/17/2021
+
+# Total: 52.75 hours
