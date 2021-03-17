@@ -1,17 +1,17 @@
 # Week One  
 ### 1/20/21 (2.0 hr)
-1.0 hr - First **group meeting**.  
-1.0 hr - Set up development environment (download and install needed development tools and applications).
+1.0 hr - First **group meeting**  
+1.0 hr - Set up development environment (download and install needed development tools and applications)
 ### 1/22/21 (1.0 hr)
-1.0 hr - **Group meeting** w/ professor.
+1.0 hr - **Group meeting** w/ professor
 ### 1/24/21 (1.0 hr)
-1.0 hr - Further setup of development environment (installing/updating Android Studio).  
+1.0 hr - Further setup of development environment (installing/updating Android Studio)  
 # Week Two  
-### 1/25/21 (2.0 hr)
-1.0 hr - **Group meeting** reviewing group member skills and discussing our development plan.  
-1.0 hr - Working on the project prospectus.
+### 1/25/21 (2.0 hr)  
+1.0 hr - **Group meeting** reviewing group member skills and discussing our development plan  
+1.0 hr - Working on the project prospectus  
 ### 1/27/21 (5.0 hr)
-1.0 hr - **Group meeting** to finalize the prospectus and get started on feasibility report.  
+1.0 hr - **Group meeting** to finalize the prospectus and get started on feasibility report  
 2.0 hr - Worked with Aaron to get smart contracts working  
 2.0 hr - Github tutorial  
 # Week Three  
@@ -32,17 +32,17 @@
 ### 2/11/21 (4.0 hr)  
 4.0 hr - Further learning React Native while creating the UI for the login screen  
 ### 2/11/21 (3.0 hr)  
-3.0 hr - Worked with Brad on creating more "screen" files for future development and getting the Navigation Stack working. 
+3.0 hr - Worked with Brad on creating more "screen" files for future development and getting the Navigation Stack working 
 # Week 5  
 ### 2/15/21 (2.0 hr)  
 2.0 hr - **Group meeting** and working on app  
 ### 2/17/21 (2.5 hr)  
 2.5 hr - **Group meeting** and working on app  
 ### 2/18/21 (2.0 hr)  
-2.0 hr - Tried to figure out how to get nested tab navigation within a stack navigation.  
+2.0 hr - Tried to figure out how to get nested tab navigation within a stack navigation  
 ### 2/19/21 (4.0 hr)  
 2.0 hr - **Group meeting** and work on sprint 1 document  
-2.0 hr - Work on app and got the nested tab navigation within a stack navigation working. Also worked on a few other misc. things in the app.  
+2.0 hr - Work on app and got the nested tab navigation within a stack navigation working. Also worked on a few other misc. things in the app  
 # Week 6  
 ### 2/22/21 (2.0 hr)  
 1.0 hr - **Group meeting** and finish sprint 1 report  
@@ -82,8 +82,13 @@
 1.5 hr - Payment screen layout wireframing placeholder for where the chat will be and adding a memo text input  
 1.0 hr - Added send/request confirmation when trying to send/request ETH  
 # Week 9  
+### 3/15/21 (2.5 hr)  
+0.5 hr - **Group meeting**  
+2.0 hr - Work on payment screen and other misc stuff  
+### 3/16/21 (1.0 hr)  
+1.0 hr - Clean up code and formatting for User Search Screen and Payment Screen 
 # Week 10  
 # Week 11  
 # Week 12   
 
-## **Total: 73 hours**
+## **Total: 76.5 hours**
