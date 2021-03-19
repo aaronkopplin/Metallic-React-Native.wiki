@@ -24,7 +24,7 @@ Josh
 Myren
 
 ## Problems Encountered
-Have you tried rerunning the program? Oh yeah, have you tried doing it again? Maybe if we looks at the screen long enough the problem will just go away?
+Have you tried rerunning the program? Oh yeah, have you tried doing it again? Maybe if we look at the screen long enough the problem will just go away?
 
 Aaron
 
