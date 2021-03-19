@@ -109,4 +109,4 @@ Sectioned contacts by letter and changed to sectioned list (2.0 hours)
 
 Research on how to remove documents from firebase, Sectioned Lists in react native, and Maps in JavaScript (2.5 hours)
 
-# Total: 58.25 hours
+# Total: [58.25 hours]
