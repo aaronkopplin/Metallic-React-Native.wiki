@@ -13,6 +13,8 @@ Josh
 Myren
 
 ## Progress Reflection  
+The beeps and the boops do the things.
+
 Aaron
 
 Brad
@@ -21,7 +23,9 @@ Josh
 
 Myren
 
-## Problems Encountered  
+## Problems Encountered
+Have you tried rerunning the program? Oh yeah, have you tried doing it again? Maybe if we looks at the screen long enough the problem will just go away?
+
 Aaron
 
 Brad
@@ -30,7 +34,9 @@ Josh
 
 Myren
 
-## Projected Progress  
+## Projected Progress
+On our way to becoming the next bill gates
+
 Aaron
 
 Brad
