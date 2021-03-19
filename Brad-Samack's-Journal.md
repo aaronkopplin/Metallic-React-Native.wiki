@@ -99,6 +99,14 @@ Meeting with Group
 
 Work on contacts integration with database (2.0 hours)
 
-### 3/17/2021
+### 3/17/2021 (2.0 hours)
+Meeting with group (2.0 hours)
 
-# Total: 52.75 hours
+### 3/18/2021 (5.5 hours)
+Added ability to remove contacts (1.0 hours)
+
+Sectioned contacts by letter and changed to sectioned list (2.0 hours)
+
+Research on how to remove documents from firebase, Sectioned Lists in react native, and Maps in JavaScript (2.5 hours)
+
+# Total: 58.25 hours
