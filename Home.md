@@ -9,6 +9,8 @@
 
 [Sprint 2 Presentation](https://docs.google.com/presentation/d/1BvHa5W69MX-BpaIFpvsQxx-Gh-9R2hQbWDJZg6CxT2k/edit?usp=sharing)
 
+[Sprint 3 Report](https://github.com/aaronkopplin/Metallic-Android/wiki/Sprint-3-Report)
+
 ## Journals
 [Aaron's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
 
