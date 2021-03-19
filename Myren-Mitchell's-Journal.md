@@ -120,4 +120,10 @@ Team meeting to go over work for the week and work time on saving photos to Fire
 ### 3/16/2021 (1 hour)
 Got the image picker working on web and mobile.
 
-# Total: 51.5 hours
+### 3/17/2021 (2 hours)
+Team meeting to go over progress and I got images to be uploaded through web browsers to firebase storage
+
+### 3/19/2021 (2.5 hours)
+Worked on trying to upload images from browser to firebase storage as png files
+
+# Total: 56 hours
