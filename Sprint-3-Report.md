@@ -10,7 +10,7 @@ Brad
 
 Josh
 
-Myren started off the third sprint by first finishing up the styling of the Recent Chats page from the previous sprint. Afterwards, they began working on adding a feature to allow users to upload and change their profile pictures. So far, they have been able to upload photos using the React Native image picker to Firebase Storage and in the next sprint, they will focus on retrieving these photos to be displayed on the MyAccount page.
+Myren started off the third sprint by first finishing up the styling of the Recent Chats page from the previous sprint. Afterwards, they began working on adding a feature to allow users to upload and change their profile pictures.
 
 ## Progress Reflection  
 The beeps and the boops do the things.
@@ -21,7 +21,7 @@ Brad
 
 Josh
 
-Myren did not make as much progress as they wanted, but the work involved in connecting our project to Firebase storage and working with image pickers ended up being much more complicated than we originally though it would be.
+Myren did not make as much progress as they wanted, but the work involved in connecting our project to Firebase storage and working with image pickers ended up being much more complicated than we originally though it would be. So far, they have been able to upload photos using the React Native image picker to Firebase Storage and in the next sprint, they will focus on retrieving these photos to be displayed on the MyAccount page.
 
 ## Problems Encountered
 Have you tried rerunning the program? Oh yeah, have you tried doing it again? Maybe if we look at the screen long enough the problem will just go away?
