@@ -43,7 +43,7 @@ Brad
 
 Josh
 
-Myren
+The main problems that Myren ran into during this sprint revolved around getting information from the React Native image picker, such as the chosen image's filename and uri. Without this information, it is impossible to upload the file to Firebase storage. Then once they were able to upload photos successfully, the file type was changed by Firebase and they realized that it is caused by an error that the development team is currently working on fixing. This ended up taking up much of the second half of the sprint's time since they had to use a a different system to send information over to Firebase.
 
 ## Update of Burndown Chart
 Wowee A Chart!
