@@ -4,7 +4,7 @@ Prepared By: Aaron Kopplin, Brad Samack, Josh Hubbard, Myren Mitchell
 
 Team Metallic started this sprint with the goal of...
 
-Aaron
+Aaron - For me, this sprint was all about Ethereum accounts. I intended to allow for depositing ether, sending payments, and working with addresses and accounts. I succeeded in depositing test-net ether to the accounts, as well as querying the blockchain for account balances using infura, which is an service provider that allows us to interact with the ethereum blockchain from javascript.
 
 Brad
 
@@ -15,7 +15,7 @@ Myren started off the third sprint by first finishing up the styling of the Rece
 ## Progress Reflection  
 The beeps and the boops do the things.
 
-Aaron
+Aaron - This sprint, I learned a lot about ethers.js, the javascript library we are using to talk with our ethereum blockchain service provider. This provider is an api endpoint that can interact with the ethereum blockchain. This sprint, I moved the account creation from app.js to the create account page. I also reworked the way that the account is stored and retrieved from memory. Then, I deposited some test thereum to our accounts and was able to successfully display the correct balance of the accounts. I intended to send payments between accounts this sprint, and I did write a script for that but I have not tested it. I was sidetracked from testing this when I noticed that the addresses for each users account were not stored on firebase yet. So, I went about adding that information to the database. Now, all new accounts have addresses generated for them and the public address is stored on the databse. This will allow us to better test the payments page, and next sprint we should be able to make payments between accounts and have them displayed on the app for the user. This sprint, I also moved the account information (public address, private key, and mnemonic) to a separate page that the user can access through the account page. This way, our app is more in line with the idea of hiding the confusing information from the user, and improving the user experience. 
 
 Brad
 
@@ -37,7 +37,7 @@ The main problems that Myren ran into during this sprint revolved around getting
 ## Projected Progress
 On our way to becoming the next bill gates
 
-Aaron
+Aaron - Next sprint, I will be implementing payments between accounts. I will also be making the user experience better along the lines of ethereum accounts. Users need to be prompted to back up their accounts. Ethereum balances can be retrieved using this mnemonic, which is the random seed that was used to initially generate the public and private keys for the account. Users should also be able to restore an account from their mnemonic. Lastly, I will be displaying a QR code for the account on the account details page, which will allow users to deposit eth to their account by scanning this QR code from another ethereum wallet provider. 
 
 Brad
 
@@ -55,7 +55,7 @@ Issues Created for Sprint 4:
 More will be added as needed.
 
 ## Teamwork Reflections  
-Aaron
+Aaron - Sprint three was a little overwheling for me at first with the amount of work that I needed to do. At the beginning of this sprint  I was very unfamiliar with ethere js. However this sprint, I learned more about ethers js, and used it to create accounts as well as talk with the ethereum blockchain using the built in provider class, which takes an api key for an infura provider. I had to make an infura account for the app as well. I also learned how to get free test ether from a faucet. I did not accomplish sending payments this sprint, but I did lay the necessary ground work and I feel confident about next sprint now that I have more experience with ethers js, firebase, and react native. 
 
 Brad
 
