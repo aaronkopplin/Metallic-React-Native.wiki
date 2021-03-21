@@ -41,7 +41,7 @@ Aaron - Next sprint, I will be implementing payments between accounts. I will al
 
 Brad
 
-Josh will finish completing the workings of the payments screen in the next sprint. Along with this, he will work on wireframing and completing the recent chats screen.  
+Josh will finish completing the workings of the payments screen in the next sprint. Along with this, he will work on wireframing the recent chats screen, displaying all users that the logged in user has had a chat/payment with on that screen, and on selecting one of these users, navigating to the payments screen and populating it with the corresponding message feed and user information.  
 
 Myren
 
@@ -68,7 +68,7 @@ Aaron - Sprint three was a little overwhelming for me at first with the amount o
 
 Brad
 
-Josh
+Josh feels that there continues to be good group teamwork and communication. We are helping each other out when one of us runs into a roadblock and it is brought up in our group meetings.  
 
 Myren
 
