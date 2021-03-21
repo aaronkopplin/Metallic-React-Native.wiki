@@ -51,11 +51,11 @@ Wowee A Chart!
 Issues Modified / Migrated over for sprint 4:
 
 Issues Created for Sprint 4:
-aaron - prompt the user to add external eth to their account
-aaron - prompt the user to back up their account with mnemonic
-aaron - add qr code to account detail page
-aaron - work with payments page to make and display payments
-aaron - restore account from mnemonic
+aaron - prompt the user to add external eth to their account  
+aaron - prompt the user to back up their account with mnemonic  
+aaron - add qr code to account detail page  
+aaron - work with payments page to make and display payments  
+aaron - restore account from mnemonic  
 
 More will be added as needed.
 
