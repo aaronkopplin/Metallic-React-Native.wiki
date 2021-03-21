@@ -68,7 +68,7 @@ Aaron - Sprint three was a little overwhelming for me at first with the amount o
 
 Brad
 
-Josh feels that there continues to be good group teamwork and communication. We are helping each other out when one of us runs into a roadblock and it is brought up in our group meetings.  
+Josh feels that there continues to be good group teamwork and communication. We are helping each other out when one of us runs into a roadblock and it is brought up in our group meetings. The group dynamic has also worked out in a way that we have figured out what each of our strengths are and have taken tasks that best fit each of us in order to produce quality coding/development at a quicker pace.   
 
 Myren
 
