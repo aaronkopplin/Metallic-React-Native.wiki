@@ -46,5 +46,9 @@ work on presentation
 work on ethers js  
 **mar 15 (2.5 hours)**  
 account details  
+**mar 17 (3 hours)**  
+work on depositing ether and seeing balance  
+**mar 19 (4 hours)**  
+work on payments page and storing mnemonic and creating account  
 ***TOTAL***  
-56.5 hours   
+63.5 hours   
