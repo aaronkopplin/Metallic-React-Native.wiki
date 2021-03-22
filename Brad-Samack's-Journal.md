@@ -109,4 +109,8 @@ Sectioned contacts by letter and changed to sectioned list (2.0 hours)
 
 Research on how to remove documents from firebase, Sectioned Lists in react native, and Maps in JavaScript (2.75 hours)
 
-# Total: [60.50 hours]
+### 3/22/2021 (2.5 hours)
+Filling in and Editing together parts of the Sprint 3 report. (1.0 hours)
+
+Handled Merging everyone's code together to master, so that we have an accurate current build for the project. (1.5 hours)
+# Total: [63.00 hours]
