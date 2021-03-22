@@ -37,7 +37,7 @@ Brad aims to finish designing the contacts screen along with getting the app to 
 
 Josh will finish completing the workings of the payments screen in the next sprint. Along with this, he will work on wireframing the recent chats screen, displaying all users that the logged in user has had a chat/payment with on that screen, and on selecting one of these users, navigating to the payments screen and populating it with the corresponding message feed and user information.  
 
-Myren
+For the next sprint, Myren is focusing on getting the photo upload feature working on both the android and ios versions of the app. They also want to be able to re-upload those photos and set them as the profile picture shown on my My Account page.
 
 ## Update of Burndown Chart
 ![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Burndown%20Chart%20Sprint%203.png)
@@ -69,7 +69,7 @@ Brad's confident in his team and finds the group dynamic to work well. Everyone 
 
 Josh feels that there continues to be good group teamwork and communication. We are helping each other out when one of us runs into a roadblock and it is brought up in our group meetings. The group dynamic has also worked out in a way that we have figured out what each of our strengths are and have taken tasks that best fit each of us in order to produce quality coding/development at a quicker pace.   
 
-Myren
+Myren has continued to enjoy working with this group. Everyone is extremely helpful and it is easy to get in contact with everyone. Our weekly meetings allow us to track the progress we have made throughout the sprints and it makes it easier for us to work together on more difficult tasks.
 
 ## Conclusion  
 In the end, what is life?
