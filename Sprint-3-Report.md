@@ -2,8 +2,6 @@ Prepared By: Aaron Kopplin, Brad Samack, Josh Hubbard, Myren Mitchell
 
 ## Intended Progress
 
-Team Metallic started this sprint with the goal of...
-
 For Aaron, this sprint was all about Ethereum accounts. He intended to allow for depositing ether, sending payments, and working with addresses and accounts. Aaron succeeded in depositing test-net ether to the accounts, as well as querying the blockchain for account balances using infura, which is an service provider that allows us to interact with the ethereum blockchain from javascript.
 
 Brad started this sprint with the main task to implement the contacts functionality. This entailed implementing contacts within the database, making each users contacts unique to them, designing the screen, and all the backend programming behind its implementation in code. 
@@ -22,7 +20,6 @@ Josh feels that he has made a reasonable amount of progress throughout sprint 3,
 Myren did not make as much progress as they wanted, but the work involved in connecting our project to Firebase storage and working with image pickers ended up being much more complicated than we originally though it would be. So far, they have been able to upload photos using the React Native image picker to Firebase Storage and in the next sprint, they will focus on retrieving these photos to be displayed on the MyAccount page.
 
 ## Problems Encountered
-Have you tried rerunning the program? Oh yeah, have you tried doing it again? Maybe if we look at the screen long enough the problem will just go away?
 
 The main issue that Aaron encountered was refactoring the ethereum wallet creation process. It took a while to decide at which point the actual ethereum account would be created and written to memory. Originally, we had it created in the main method for the app, which meant that the account would get created when the app was first launched by the user. However, I decided it made more sense to have the account created when the user made their Metallic account. The benefit here would be that the public address could get written to firebase at the same time as the other account data. This way, the address is now available, which is needed for sending payments on the app. Also, rather than passing props to the screens, we have it so that each screen that needs access to the account will pull it from memory as needed. 
 
@@ -32,8 +29,7 @@ Josh ran into a few problems while working on the payments screen with one being
 
 The main problems that Myren ran into during this sprint revolved around getting information from the React Native image picker, such as the chosen image's filename and uri. Without this information, it is impossible to upload the file to Firebase storage. Then once they were able to upload photos successfully, the file type was changed by Firebase and they realized that it is caused by an error that the development team is currently working on fixing. This ended up taking up much of the second half of the sprint's time since they had to use a different system to send information over to Firebase.
 
-## Projected Progress
-On our way to becoming the next bill gates
+## Projected Progress  
 
 Next sprint, Aaron will be implementing payments between accounts. He will also be making the user experience better along the lines of ethereum accounts. Users need to be prompted to back up their accounts. Ethereum balances can be retrieved using this mnemonic, which is the random seed that was used to initially generate the public and private keys for the account. Users should also be able to restore an account from their mnemonic. Lastly, Aaron will be displaying a QR code for the account on the account details page, which will allow users to deposit eth to their account by scanning this QR code from another ethereum wallet provider. 
 
