@@ -72,4 +72,4 @@ Josh feels that there continues to be good group teamwork and communication. We 
 Myren has continued to enjoy working with this group. Everyone is extremely helpful and it is easy to get in contact with everyone. Our weekly meetings allow us to track the progress we have made throughout the sprints and it makes it easier for us to work together on more difficult tasks.
 
 ## Conclusion  
-In the end, what is life?
+Many of the main features of the app started coming together this sprint. Mainly, the addition of contacts, searching for users, and account details will allow for most of the functionality that we will need in the final project. We are looking forward to implementing payments and then polishing up the user experience by tailoring the look, feel, and flow of the app. 
