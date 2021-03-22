@@ -6,7 +6,8 @@
 [Week 6](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-6) |
 [Week 7](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-7) |
 [Week 8](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-8) |
-[Week 9](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-9)
+[Week 9](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-9) |
+[Week 10](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-10)
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
@@ -109,6 +110,7 @@ Sectioned contacts by letter and changed to sectioned list (2.0 hours)
 
 Research on how to remove documents from firebase, Sectioned Lists in react native, and Maps in JavaScript (2.75 hours)
 
+## Week 10
 ### 3/22/2021 (2.5 hours)
 Filling in and Editing together parts of the Sprint 3 report. (1.0 hours)
 
