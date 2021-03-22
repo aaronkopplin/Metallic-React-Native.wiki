@@ -46,7 +46,7 @@ Myren
 ## Update of Burndown Chart
 ![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Burndown%20Chart%20Sprint%203.png)
 
-Overall the Burndown chart looks much better than previous sprints. The team overall has been more on top of closing issues once they finish their task, and as a result the chart looks well put together. With some issues coming up we didn't finish everything we set out to do this sprint, but the bulk of the tasks were completed. One take away from this sprint is that while diving up labor is great for progress it can also create a roadblock at times. This means communicating more effectively and expressing concerns with what we can achieve in the end will be of great benefit.
+Overall the Burndown chart looks much better than previous sprints. The team overall has been more on top of closing issues once they finish their task, and as a result the chart looks well put together. With some issues coming up we didn't finish everything we set out to do this sprint, but the bulk of the tasks were completed. One take away from this sprint is that while dividing up labor is great for progress it can also create a roadblock at times. Two brains are better than one and there have been many time this sprint we worked together to overcome challenges. 
 
 Issues Modified / Migrated over for sprint 4:
 
