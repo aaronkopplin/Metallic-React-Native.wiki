@@ -126,4 +126,7 @@ Team meeting to go over progress and I got images to be uploaded through web bro
 ### 3/19/2021 (2.5 hours)
 Worked on trying to upload images from browser to firebase storage as png files
 
-# Total: 56 hours
+### 3/20/2021 (2 hours)
+Updated Firebase storage upload function.
+
+# Total: 58 hours
