@@ -50,19 +50,19 @@ Overall the Burndown chart looks much better than previous sprints. The team ove
 
 Issues Modified / Migrated over for sprint 4:
 
-Josh - Allow for payments/messages to be sent from one user to another and have both involved user's payment/message feed to update in real time.  
+- Allow for payments/messages to be sent from one user to another and have both involved user's payment/message feed to update in real time.  
 
-Brad - Contacts Screen Design | clean up the look of the screen and show the contacts profile picture.
+- Contacts Screen Design | clean up the look of the screen and show the contacts profile picture.
 
 Issues Created for Sprint 4:  
-aaron - prompt the user to add external eth to their account  
-aaron - prompt the user to back up their account with mnemonic  
-aaron - add qr code to account detail page  
-aaron - work with payments page to make and display payments  
-aaron - restore account from mnemonic  
-Josh - Wireframe recent chats screen  
-Josh - Have recent chats screen show all users for which the logged in user has had a chat with  
-Josh - Navigate from recent chats screen to payments screen and populate message feed with sent/received messages
+- prompt the user to add external eth to their account  
+- prompt the user to back up their account with mnemonic  
+- add qr code to account detail page  
+- work with payments page to make and display payments  
+- restore account from mnemonic  
+- Wireframe recent chats screen  
+- Have recent chats screen show all users for which the logged in user has had a chat with  
+- Navigate from recent chats screen to payments screen and populate message feed with sent/received messages
 
 More will be added as needed.
 
