@@ -46,7 +46,7 @@ Josh will finish completing the workings of the payments screen in the next spri
 Myren
 
 ## Update of Burndown Chart
-Wowee A Chart!
+![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Burndown%20Chart%20Sprint%203.png)
 
 Issues Modified / Migrated over for sprint 4:
 Josh - Allow for payments/messages to be sent from one user to another and have both involved user's payment/message feed to update in real time.  
