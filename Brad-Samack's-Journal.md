@@ -117,4 +117,8 @@ Filling in and Editing together parts of the Sprint 3 report. (1.0 hours)
 Handled Merging everyone's code together to master, so that we have an accurate current build for the project. (1.5 hours)
 
 Meeting with group finalizing sprint materials for release. (1.0 hours)
-# Total: [64.00 hours]
+
+### 3/24/2021 (1.5 hours)
+Allowed filter of contacts to only show headings for contacts that are within the list and don't show headings for sections without contacts (1.5 hours)
+
+# Total: [65.50 hours]
