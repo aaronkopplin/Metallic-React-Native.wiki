@@ -1,11 +1,24 @@
 **All meetings are @ 4pm unless otherwise stated.**
 
 ### Important Upcoming Dates
-- March 22nd 2021 Sprint 3 report due @5pm
 - April 5th 2021 Sprint 4 presentation due @4pm | In person on Wednesday (5/7)
+
+## 3/29/2021 | Monday Meeting '23'
+> Individual Progress? Continue working on Sprint 4
 
 ## 3/24/2021 | Wednesday Meeting '22'
 > Sprint 4 progress
+Normal work day
+
+Some Progress on few areas
+
+some functionality with firebase storage
+
+Cleanup of contacts page
+
+Research into real-time database for firebase and synchronizing payment memos
+
+Some work on recovering account through mnemonic
 
 ## 3/22/2021 | Monday Meeting '21'
 > Begin Sprint 4 and Wrap up Sprint 3
