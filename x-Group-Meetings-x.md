@@ -23,6 +23,10 @@ Some work on recovering account through mnemonic
 ## 3/22/2021 | Monday Meeting '21'
 > Begin Sprint 4 and Wrap up Sprint 3
 
+Finished Sprint 3
+
+Added some issues to Zen Hub
+
 ## 3/17/2021 | Wednesday Meeting '20'
 > Sprint 3 report work time
 
@@ -34,6 +38,8 @@ Some work on recovering account through mnemonic
 
 ## 3/08/2021 | Monday in Class '17'
 > Sprint 2 Class Presentation
+- Presentation Day
+- Mental Health Day Wednesday
 
 ## 3/03/2021 | Wednesday Meeting '16'
 > Sprint 2 report work and general work day
