@@ -3,6 +3,9 @@
 ### Important Upcoming Dates
 - April 5th 2021 Sprint 4 presentation due @4pm | In person on Wednesday (5/7)
 
+## 4/3/2021 | Saturday Meeting '25' @2pm
+> Sprint 4 presentation work day
+
 ## 3/31/2021 | Wednesday Meeting '24'
 > Sprint 4 progress
 
