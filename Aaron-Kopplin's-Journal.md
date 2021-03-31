@@ -50,13 +50,13 @@ account details
 work on depositing ether and seeing balance  
 **mar 19 (4 hours)**  
 work on payments page and storing mnemonic and creating account  
-** mar 24 (4 hours) **  
+**mar 24 (4 hours)**  
 added QR codes to account detail page  
-** mar 26 (3 hours) **  
+**mar 26 (3 hours)**  
 account recovery  
-** mar 29 (4 hours) **  
+**mar 29 (4 hours)**  
 account recovery  
-** mar 31 (2.5 hours) **  
+**mar 31 (2.5 hours)**  
 bug fixes for login process  
 ***TOTAL***  
 77 hours   
