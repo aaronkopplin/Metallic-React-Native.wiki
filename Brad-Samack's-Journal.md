@@ -123,4 +123,13 @@ Allowed filter of contacts to only show headings for contacts that are within th
 
 Group Meeting work Day (1.0 hours)
 
-# Total: [66.50 hours]
+## Week 11
+### 3/29/2021 (3.0 hours)
+Meeting with Group.
+
+Created Recent Chats screen with Aaron to show recent chats with users and navigate to payments for them.
+
+### 3/31/2021 (2.5 hours)
+Meeting with Group combining branches and code to working version of the app (2.5 hours)
+
+# Total: [72.00 hours]
