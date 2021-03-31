@@ -129,4 +129,16 @@ Worked on trying to upload images from browser to firebase storage as png files
 ### 3/20/2021 (2 hours)
 Updated Firebase storage upload function.
 
-# Total: 58 hours
+## Week 10
+### 3/22/2021 (2 hours)
+
+### 3/24/2021 (2 hours)
+Successfully upload photos to firebase storage as images and file names are formatted correctly.
+
+## Week 11
+### 3/29/2021 (2 hours)
+Updated displayed profile images to match uploaded images in Firebase Storage
+
+### 3/31/2021 ( )
+
+# Total: 66 hours
