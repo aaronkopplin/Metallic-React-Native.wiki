@@ -89,8 +89,16 @@
 1.0 hr - Clean up code and formatting for User Search Screen and Payment Screen  
 ### 3/17/21 (2.5 hr)  
 2.5 hr - **Group meeting** and working on misc things on the payment screen and helping with contacts screen  
+### 3/19/21 (4.0 hr)  
+4.0 hr - Worked with Aaron to get mnemonic and wallet addresses working  
 # Week 10  
+### 3/22/21 (2.0 hr)  
+2.0 hr - **Group meeting** and working on the payments screen  
+### 3/24/21 (2.0 hr)  
+2.0 hr - **Group meeting** and again working on getting messages sent from the payments screen to the db  
 # Week 11  
+### 3/29/21 (2.0 hr)  
+2.0 hr - **Group meeting** and 
 # Week 12   
 
 ## **Total: 79 hours**
