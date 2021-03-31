@@ -101,7 +101,7 @@
 2.0 hr - **Group meeting** and working on messages to be communicated to both the sender's and receiver's db  
 ### 3/31/21 (4.0 hr)  
 0.5 hr - **Group meeting**  
-3.5 hr - Getting sent messages to populate on the screen from db
+3.5 hr - Work with Brad on getting sent/received messages to populate on the screen from db
 # Week 12   
 
 ## **Total: 93 hours**
