@@ -133,4 +133,10 @@ Created Recent Chats screen with Aaron to show recent chats with users and navig
 ### 3/31/2021 (2.5 hours)
 Meeting with Group combining branches and code to working version of the app (2.5 hours)
 
-# Total: [72.00 hours]
+### 4/2/2021 (3.0 hours)
+Reworking and Cleaning up design of contacts screen
+
+### 4/3/2021 (2.5 hours)
+Meeting with group beginning presentation and working on a demoable version of the project (2.5 hours)
+
+# Total: [77.50 hours]
