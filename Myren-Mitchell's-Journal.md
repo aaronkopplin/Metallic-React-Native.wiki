@@ -142,7 +142,7 @@ Updated displayed profile images to match uploaded images in Firebase Storage
 ### 3/31/2021 (2.5 hours)
 Worked on adding iOS permissions before accessing photo library
 
-### 4/3/2021 ( )
+### 4/3/2021 (2.5 hours)
 Team meeting to finalize presentation for the next sprint.
 
-# Total: 68.5 hours
+# Total: 71 hours
