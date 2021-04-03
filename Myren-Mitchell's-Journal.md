@@ -139,6 +139,10 @@ Successfully upload photos to firebase storage as images and file names are form
 ### 3/29/2021 (2 hours)
 Updated displayed profile images to match uploaded images in Firebase Storage
 
-### 3/31/2021 ( )
+### 3/31/2021 (2.5 hours)
+Worked on adding iOS permissions before accessing photo library
 
-# Total: 66 hours
+### 4/3/2021 ( )
+Team meeting to finalize presentation for the next sprint.
+
+# Total: 68.5 hours
