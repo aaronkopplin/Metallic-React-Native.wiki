@@ -104,6 +104,9 @@
 3.5 hr - Work with Brad on getting sent/received messages to populate on the screen from db  
 ### 4/2/21 (4.0 hr)  
 4.0 hr - Wireframing the chat portion of the payments screen and optimizing set/get data from the db  
+### 4/3/21 (4.0 hr)  
+3.0 hr - Getting the db speed for setting/getting messages to be close to realtime  
+1.0 hr - Misc. screen styling
 # Week 12   
 
-## **Total: 97 hours**
+## **Total: 101 hours**
