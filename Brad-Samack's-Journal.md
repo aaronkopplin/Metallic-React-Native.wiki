@@ -136,7 +136,8 @@ Meeting with Group combining branches and code to working version of the app (2.
 ### 4/2/2021 (3.0 hours)
 Reworking and Cleaning up design of contacts screen
 
-### 4/3/2021 (2.5 hours)
+### 4/3/2021 (7.0 hours)
 Meeting with group beginning presentation and working on a demoable version of the project (2.5 hours)
 
-# Total: [77.50 hours]
+Styling and Cleaning up pages within the app. Accounts/Contacts/Recent Chats (4.5 hours)
+# Total: [82.00 hours]
