@@ -107,6 +107,7 @@
 ### 4/3/21 (4.0 hr)  
 3.0 hr - Getting the db speed for setting/getting messages to be close to realtime  
 1.0 hr - Misc. screen styling
-# Week 12   
-
+# Week 12  
+### 4/5/21 (1 hr)  
+1.0 hr - **Group meeting** to finish up Sprint 4 presentation and github Sprint 4 tag
 ## **Total: 101 hours**
