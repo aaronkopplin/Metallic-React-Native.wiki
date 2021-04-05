@@ -145,4 +145,7 @@ Worked on adding iOS permissions before accessing photo library
 ### 4/3/2021 (2.5 hours)
 Team meeting to finalize presentation for the next sprint.
 
+## Week 12
+### 4/5/2021 ( )
+
 # Total: 71 hours
