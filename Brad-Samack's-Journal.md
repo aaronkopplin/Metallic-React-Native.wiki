@@ -8,7 +8,8 @@
 [Week 8](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-8) |
 [Week 9](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-9) |
 [Week 10](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-10) |
-[Week 11](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-11)
+[Week 11](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-11) |
+[Week 12](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-12)
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
@@ -140,4 +141,11 @@ Reworking and Cleaning up design of contacts screen
 Meeting with group beginning presentation and working on a demoable version of the project (2.5 hours)
 
 Styling and Cleaning up pages within the app. Accounts/Contacts/Recent Chats (4.5 hours)
-# Total: [82.00 hours]
+
+## Week 12
+### 4/5/2021 (2.0 hours)
+Finalizing Sprint 4 Presentation and Github Release (1.0 hours)
+
+Short Group Meeting discussing next Sprint Plans and other details (1.0 hours)
+
+# Total: [84.00 hours]
