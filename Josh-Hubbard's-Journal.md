@@ -109,5 +109,5 @@
 1.0 hr - Misc. screen styling
 # Week 12  
 ### 4/5/21 (1 hr)  
-1.0 hr - **Group meeting** to finish up Sprint 4 presentation and github Sprint 4 tag
-## **Total: 101 hours**
+1.0 hr - **Group meeting** to finish up Sprint 4 presentation and GitHub Sprint 4 tag  
+## **Total: 102 hours**
