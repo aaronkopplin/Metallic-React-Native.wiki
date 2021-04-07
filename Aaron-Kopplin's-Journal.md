@@ -59,6 +59,6 @@ account recovery
 **mar 31 (2.5 hours)**  
 bug fixes for login process  
 **april 3 (1 hour)**  
-work on presentation
+work on presentation  
 ***TOTAL***  
 78 hours   
