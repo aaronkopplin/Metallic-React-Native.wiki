@@ -148,4 +148,10 @@ Finalizing Sprint 4 Presentation and Github Release (1.0 hours)
 
 Short Group Meeting discussing next Sprint Plans and other details (1.0 hours)
 
-# Total: [84.00 hours]
+### 4/7/2021 (1.5 hours)
+Sprint 4 Group Presentations (1.5 hours)
+
+### 4/8/2021 (3.0 hours)
+Looking into code execution cleanup and speeding up image loading for profile pictures. (3.0 hours)
+
+# Total: [88.5 hours]
