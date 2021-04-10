@@ -146,6 +146,13 @@ Worked on adding iOS permissions before accessing photo library
 Team meeting to finalize presentation for the next sprint.
 
 ## Week 12
-### 4/5/2021 ( )
+### 4/5/2021 (1 hour)
+Worked on finishing up everything for the sprint 4 deadline.
 
-# Total: 71 hours
+### 4/7/2021 (2 hours)
+In class sprint 4 presentation, brief team meeting afterward to go over our work for the rest of the week.
+
+### 4/10/2021 (2 hours)
+Started working on iOS permissions and updating my code to master
+
+# Total: 76 hours
