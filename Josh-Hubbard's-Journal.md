@@ -110,4 +110,11 @@
 # Week 12  
 ### 4/5/21 (1.0 hr)  
 1.0 hr - **Group meeting** to finish up Sprint 4 presentation and GitHub Sprint 4 tag  
-## **Total: 102 hours**
+### 4/7/21  
+**In-Class Presentation**  
+### 4/9/21 (1.0 hr)  
+1.0 hr - Stylizing Payment screen chat log bubbles to fix some string manipulation issues after "actual" payments were implemented  
+# Week 13  
+### 4/12/21 (2.0 hr)  
+2.0 hr - **Group meeting** and got permissions for iOS working to allow the user to access their camera roll to change their profile picture  
+## **Total: 105 hours**
