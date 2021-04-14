@@ -9,7 +9,8 @@
 [Week 9](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-9) |
 [Week 10](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-10) |
 [Week 11](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-11) |
-[Week 12](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-12)
+[Week 12](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-12) |
+[Week 13](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-13)
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
