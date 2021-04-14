@@ -1,6 +1,6 @@
 Prepared By: Aaron Kopplin, Brad Samack, Josh Hubbard, Myren Mitchell
 
-Intended Progress
+##Intended Progress
 Aaron
 
 Brad
@@ -9,7 +9,7 @@ Josh
 
 Myren
 
-Progress Reflection
+##Progress Reflection
 Aaron
 
 Brad
@@ -17,7 +17,7 @@ Brad
 Josh
 Myren
 
-Problems Encountered
+##Problems Encountered
 Aaorn
 
 Brad
@@ -26,7 +26,7 @@ Josh
 
 Myren
 
-Projected Progress
+##Projected Progress
 Aaron
 
 Brad
@@ -35,9 +35,9 @@ Josh
 
 Myren
 
-Update of Burndown Chart
+##Update of Burndown Chart
 
-Teamwork Reflections
+##Teamwork Reflections
 Aaron
 
 Brad
@@ -46,4 +46,4 @@ Josh
 
 Myren
 
-Conclusion
+##Conclusion
