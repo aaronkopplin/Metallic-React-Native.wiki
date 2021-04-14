@@ -154,4 +154,15 @@ Sprint 4 Group Presentations (1.5 hours)
 ### 4/8/2021 (3.0 hours)
 Looking into code execution cleanup and speeding up image loading for profile pictures. (3.0 hours)
 
-# Total: [88.5 hours]
+## Week 13
+### 4/12/2021 (2.0 hours)
+Set All Images in firebase storage to public to speed up image loading and began working changes into code.
+
+Group Meeting (2.0 hours)
+
+### 4/14/2021 (3.5 hours)
+Met with Group and Implemented User Images and Default Images into All App Screens. (3.0 hours)
+
+Minor Tweaks to screen styling. (.5 hours)
+
+# Total: [94.0 hours]
