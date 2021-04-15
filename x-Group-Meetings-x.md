@@ -20,6 +20,10 @@
 ## 4/14/2021 | Wednesday Meeting '29'
 > Sprint 5 progress and begin report
 
+Fix Account Creation
+
+Fix up Screen Designs to a sleek uniform designs
+
 ## 4/12/2021 | Monday Meeting '28'
 > Sprint 5 Work
 
