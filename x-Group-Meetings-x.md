@@ -1,7 +1,30 @@
 **All meetings are @ 4pm unless otherwise stated.**
 
 ### Important Upcoming Dates
-- April 5th 2021 Sprint 4 presentation due @4pm | In person on Wednesday (5/7)
+- Monday April 19th 2021    | Sprint 5 report due @5pm | Project Title and Abstract due @ 12pm (Post to Wiki and Slack tagging Professor) | Schedule Zoom Meeting and put link and code in title/abstract document due @12pm
+- Wednesday April 21st 2021 | Poster Slides Posted on Wiki due @12pm
+- Friday April 23rd 2021    | Downloadable Lightning Talk Video due due @12pm | (Upload to Google Drive and post to link to wiki)
+
+## 4/28/2021 | Wednesday Final Presentations '32'
+> 4-5pm Zoom meetings to present poster and showcase project
+> Business casual (Dress shirt / polo)
+
+## 4/21/2021 | Wednesday Meeting '31'
+> Poster Slides Due @12pm
+> Work on Lightning talk video and presentation slides
+
+## 4/19/2021 | Monday Meeting '30' **Upcoming**
+> sprint 5 due 
+> Work on finalizing project and Poster/Lightning talk
+
+## 4/14/2021 | Wednesday Meeting '29'
+> Sprint 5 progress and begin report
+
+## 4/12/2021 | Monday Meeting '28'
+> Sprint 5 Work
+
+## 4/7/2021 | Wednesday Presentations '27'
+> Sprint 4 Presentation day
 
 ## 4/5/2021 | Monday Meeting '26'
 > Sprint 4 Presentation Due
