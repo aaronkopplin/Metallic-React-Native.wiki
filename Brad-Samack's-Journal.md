@@ -166,4 +166,12 @@ Met with Group and Implemented User Images and Default Images into All App Scree
 
 Minor Tweaks to screen styling. (.5 hours)
 
-# Total: [94.0 hours]
+### 4/15/2021 (5.0 hours)
+Updating Wiki in Preparation for Final Deliverables and updated meeting schedule (0.5 hours)
+
+Spend Time Redesigning App on Web to have The Screens be more confined rather than stretch across the entire screen (3.0 hours)
+
+Added color to the buttons to make them look more usable taking feedback from the previous sprint as inspiration for the change (0.5 hours)
+
+Solved an issue where the App was not letting accounts be created on mobile devices. Fix is probably placeholder until a better method is worked out (1.0 hours)
+# Total: [99.0 hours]
