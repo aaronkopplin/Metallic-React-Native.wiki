@@ -119,5 +119,5 @@
 2.0 hr - **Group meeting** and got permissions for iOS working to allow the user to access their camera roll to change their profile picture  
 # NOTE  
 ### 4/11/21 - 4/18/21  
-**I tested positive for Covid on 4/12/21 and symptoms started 4/11/21. I had no real work done during this timeframe due to having little to no energy to do anything because of my Covid symptoms.**
+**I tested positive for Covid on 4/12/21 and symptoms started 4/11/21. I was unable to get any real work done during this timeframe due to having little to no energy to do anything at all because of my Covid symptoms.**
 ## **Total: 105 hours**
