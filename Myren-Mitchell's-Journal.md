@@ -161,6 +161,6 @@ Started working on iOS permissions and updating my code to master
 
 ### 4/14/2021 (2.5 hours)
 
-### 4/17/2021
+### 4/17/2021 (1 hour)
 
-# Total: 80.5 hours
+# Total: 81.5 hours
