@@ -155,4 +155,12 @@ In class sprint 4 presentation, brief team meeting afterward to go over our work
 ### 4/10/2021 (2 hours)
 Started working on iOS permissions and updating my code to master
 
-# Total: 76 hours
+## Week 13
+
+### 4/12/2021 (2 hours)
+
+### 4/14/2021 (2.5 hours)
+
+### 4/17/2021
+
+# Total: 80.5 hours
