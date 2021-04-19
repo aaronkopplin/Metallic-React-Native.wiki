@@ -38,6 +38,13 @@ Myren is planning on continuing to improve our currently implemented features be
 
 ## Update of Burndown Chart
 
+The Team continued to make progress throughout the sprint. Slow start due to Sprint 4 releasing and then presentations in class then gradual progress as the week went on. Finishing with only 1 issue not being completed, but that was one that we felt was a stretch goal from our original plan.
+
+Not many issues Added this last week given prep for the Final presentation and deliverables.
+- Payment Screen UI/UX
+- Fix Web Account Screen Bug
+- General UI/UX Design Improvements
+
 ## Teamwork Reflections
 Aaron - Aaron is really grateful for the work that his teammates have put in thus far, and is looking forward to pushing through and finishing this project!
 
