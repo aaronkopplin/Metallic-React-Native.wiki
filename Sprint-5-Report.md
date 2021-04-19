@@ -37,6 +37,7 @@ Josh will mainly be focusing on warnings generated when setting the user's accou
 Myren is planning on continuing to improve our currently implemented features before our final presentation.
 
 ## Update of Burndown Chart
+![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Burndown%20Chart%20Sprint%205.png)
 
 The Team continued to make progress throughout the sprint. Slow start due to Sprint 4 releasing and then presentations in class then gradual progress as the week went on. Finishing with only 1 issue not being completed, but that was one that we felt was a stretch goal from our original plan.
 
