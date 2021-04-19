@@ -25,7 +25,7 @@ Brad found issues with trying to implement the images to all the screens. This c
 
 There were no real coding problems encountered by Josh, but he did test positive for Covid at the start of the second week of Sprint 5 and was unable to do much work at all during that period of time.
 
-Myren did not encounter any large problems during this sprint. Any small hiccups were resolved fairly quickly.
+Myren did not encounter any large problems during this sprint. Any small issues that came up were resolved fairly quickly.
 
 ## Projected Progress
 Aaron - The last half sprint will be mostly UI / UX improvements as well as refactoring and final testing. Aaron would like to do a little UI improvement on the payments screen. 
@@ -34,7 +34,7 @@ Brad plans to continue working on UX / UI improvements. Also working on wrapping
 
 Josh will mainly be focusing on warnings generated when setting the user's account image from an iOS device along with helping others if they need it. He will also work on cleaning up and commenting his code since he was unable to get to that during Sprint 5 as well as working on screen UI to make them a little more consistent with each other. 
 
-Myren is planning on continuing to improve our currently implemented features before our final presentation.
+Myren is planning on continuing to improve our currently implemented features before our final presentation. Similar to this sprint, they will focus on fixing known errors and cleaning up the overall design of the app.
 
 ## Update of Burndown Chart
 ![Burndown Chart](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Burndown%20Chart%20Sprint%205.png)
@@ -53,7 +53,7 @@ Brad is happy with the continued help his team continues to put in. If there's n
 
 Josh believes that the team continues to work better with each other as we approach the final sprint. Everyone is helping out where needed to make sure that we can successfully wrap up this project.
 
-Myren
+Myren has enjoyed working together with their teammates. All the team members are easy to communicate with and everyone is doing their part to complete the project.
 
 ## Conclusion
 
