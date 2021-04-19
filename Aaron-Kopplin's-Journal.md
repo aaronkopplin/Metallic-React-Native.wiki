@@ -60,5 +60,19 @@ account recovery
 bug fixes for login process  
 **april 3 (1 hour)**  
 work on presentation  
+**april 5 (2 hours)**  
+group meeting  
+**april 7 (2 hours)**  
+group meeting  
+**april 9 (4 hours)**  
+add ethereum payments  
+**april 12 (4 hours)**  
+fix create account bug  
+**april 14 (2 hours)**  
+group meeting  
+**april 16 (6 hours)**  
+account page UI improvements and refactoring of firebase code  
+**april 19 (1 hour)**  
+sprint 5 report  
 ***TOTAL***  
-78 hours   
+99 hours   
