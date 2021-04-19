@@ -25,7 +25,7 @@ Brad
 
 There were no real coding problems encountered by Josh, but he did test positive for Covid at the start of the second week of Sprint 5 and was unable to do much work at all during that period of time.
 
-Myren
+Myren did not encounter any large problems during this sprint. Any small hiccups were resolved fairly quickly.
 
 ## Projected Progress
 Aaron - The last half sprint will be mostly UI / UX improvements as well as refactoring and final testing. Aaron would like to do a little UI improvement on the payments screen. 
