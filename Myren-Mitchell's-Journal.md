@@ -158,9 +158,17 @@ Started working on iOS permissions and updating my code to master
 ## Week 13
 
 ### 4/12/2021 (2 hours)
+Team meeting to go over our work for the week. I also worked with Josh on getting iOS permissions to work with the image picker.
 
 ### 4/14/2021 (2.5 hours)
+Team meeting to continue fixing errors. Brad and I worked on improving the speed of loading profile images.
 
 ### 4/17/2021 (1 hour)
+I spend some time cleaning up code and fixing more small issues.
+
+## Week 14
+
+### 4/19/2021 ( )
+Team meeting to finish preparing our sprint 5 report.
 
 # Total: 81.5 hours
