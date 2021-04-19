@@ -7,7 +7,7 @@ Brad
 
 Josh went into Sprint 5 with the intent of implementing the user score system, creating a new tab for the user's account page, and working with Myren to get permissions working with iOS to allow access to the user's camera roll on their iOS device. Once these were finished, Josh would then work on cleaning up and commenting code along with working on the consistency between screen UI.
 
-Myren
+Myren spent this sprint working along with the other group members on several small fixes to clean up the app. Josh and Myren completed work on the profile photo upload functionality by adding iOS permissions to access the user's camera roll. Myren also spent some time working on the modals featured in the app and continued to improve the speed of loading profile pictures with Brad.
 
 ## Progress Reflection
 Aaron - Aaron finished the ethereum payments functionality this sprint. Metallic allows you to add a payment amount to a chat, and then creates, signs, and sends the transaction the the ethereum test network. Free test ether can be received automatically by using this faucet website: https://faucet.ropsten.be/ . Aaron was also able to update the user account page, as well as redirect all references to other user accounts to the same account page. The UI / UX is significantly better on the new account page. Aaron also did some refactoring, with the main improvement being moving most of the firebase methods to a single file, making maintenance and future improvements easier. 
