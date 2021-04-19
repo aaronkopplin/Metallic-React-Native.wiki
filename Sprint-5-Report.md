@@ -33,7 +33,7 @@ Brad
 
 Josh will mainly be focusing on warnings generated when setting the user's account image from an iOS device along with helping others if they need it. He will also work on cleaning up and commenting his code since he was unable to get to that during Sprint 5 as well as working on screen UI to make them a little more consistent with each other. 
 
-Myren
+Myren is planning on continuing to improve our currently implemented features before our final presentation.
 
 ## Update of Burndown Chart
 
