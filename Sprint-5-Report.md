@@ -16,7 +16,7 @@ Brad feels that his contributions to the design were good in some areas and fair
 
 Josh feels that he had good progress during Sprint 5 since he was able to complete his main tasks for the sprint. He wasn't really able to get to any of the code cleanup/commenting though.
 
-Myren
+Myren feels that they were able to help out their other team members during this last sprint. While they did not have anything large to work on by themself, they enjoyed getting to work together with their teammates to further improve the app.
 
 ## Problems Encountered
 Aaron - Creating the function to send the ethereum payments was difficult. The main roadblock was that the ethers js documentation is outdated, and there are not many recent tutorials for ethers js online. Also, there are few stack over flow questions posted, so finding the correct code was like finding a needle in the haystack, but Aaron was able to write the code to send a transaction from one account to another. 
