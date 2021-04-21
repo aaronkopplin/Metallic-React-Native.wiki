@@ -3,7 +3,7 @@
 
 [Poster Presentation Slides](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Poster%20Presentation%20Slides.pdf)
 
-[Lightning Talk Slides]()
+[Lightning Talk Slides (In progress)]()
 
 [Lightning Talk Video (In Progress)]()
 
