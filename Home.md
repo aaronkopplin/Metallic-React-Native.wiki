@@ -1,9 +1,9 @@
 ## Final Presentation Deliverables
 [Abstract](https://docs.google.com/document/d/1bqgQ00KMzG1tgkPfJ5N5bhJ7JHe6FVAa6ppjZ0Bn7LE/edit?usp=sharing)
 
-[Poster Presentation Slides](https://docs.google.com/presentation/d/16yOCM0L5YPd8YEMF0S5K9OQvpBh1xSfSoXa3I6k6bNM/edit?usp=sharing)
+[Poster Presentation Slides](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Poster%20Presentation%20Slides.pdf)
 
-[Lightning Talk Slides](https://github.com/aaronkopplin/Metallic-React-Native/blob/master/Metallic%20Lightning%20Talk%20Slides.pdf)
+[Lightning Talk Slides]()
 
 [Lightning Talk Video (In Progress)]()
 
