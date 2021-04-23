@@ -5,7 +5,7 @@
 
 [Lightning Talk Slides](https://docs.google.com/presentation/d/1JntaStrce70od_r7O7o0Chk59RNSF6h97Nany5EHBM4/edit?usp=sharing)
 
-[Lightning Talk Video (In Progress)]()
+[Lightning Talk Video](https://drive.google.com/file/d/1t5ftGU37Iy4QmWkvcq-XXZokoLmZbidC/view?usp=sharing)
 
 [Demo Video (In Progress)]()
 
