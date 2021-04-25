@@ -124,5 +124,7 @@
 ### 4/19/21 (2.0 hr)  
 2.0 hr - **Group meeting** and finalize sprint 5 deliverables  
 ### 4/20/21 (2.0 hr)  
-2.0 hr - **Group meeting** to work on the presentation slides
+2.0 hr - **Group meeting** to work on the presentation slides  
+### 4/24/21 (1.0 hr)  
+1.0 hr - Attempted to fix a bug where the app sometimes crashed when navigating to the registration screen, but couldn't figure out a fix to the issue  
 ## **Total: 109 hours**
