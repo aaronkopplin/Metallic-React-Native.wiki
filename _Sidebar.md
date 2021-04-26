@@ -1,4 +1,4 @@
-# Home
+## Home
 [Metallic](https://github.com/aaronkopplin/Metallic-React-Native/wiki)
 
 # Final Deliverables
