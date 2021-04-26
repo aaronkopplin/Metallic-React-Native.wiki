@@ -9,7 +9,7 @@
 
 [Demo Video (In Progress)]()
 
-[Final Report (https://docs.google.com/document/d/1ps1-OQC5ZqEeSSBD4K0GNQt7zMiaosR8kDA_jzr1XZw/edit?usp=sharing)]()
+[Final Report (In Progress)](https://docs.google.com/document/d/1ps1-OQC5ZqEeSSBD4K0GNQt7zMiaosR8kDA_jzr1XZw/edit?usp=sharing)
 
 ## Deliverables
 [Prospectus](https://github.com/aaronkopplin/Metallic-Android/wiki/Prospectus)
