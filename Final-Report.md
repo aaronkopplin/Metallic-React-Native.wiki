@@ -35,7 +35,7 @@ _3.14. Maintain the integrity of data, being sensitive to outdated or flawed occ
 
 The program strives to keep the database as up-to-date as possible.
 
-### Principle 4:JUDGEMENT
+### Principle 4: JUDGEMENT
 _4.04. Not engage in deceptive financial practices such as bribery, double billing, or other improper financial practices._
 
 Our project does not take any money from our users and all transactions between users are exclusive to those two users.
