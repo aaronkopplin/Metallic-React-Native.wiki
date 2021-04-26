@@ -171,4 +171,12 @@ I spend some time cleaning up code and fixing more small issues.
 ### 4/19/2021 ( )
 Team meeting to finish preparing our sprint 5 report.
 
+### 4/20/2021 ( )
+
+### 4/21/2021 ( )
+
+## Week 15
+
+### 4/26/2021 ( )
+
 # Total: 81.5 hours
