@@ -127,4 +127,7 @@
 2.0 hr - **Group meeting** to work on the presentation slides  
 ### 4/24/21 (1.0 hr)  
 1.0 hr - Attempted to fix a bug where the app sometimes crashed when navigating to the registration screen, but couldn't figure out a fix to the issue  
-## **Total: 109 hours**
+# Week 15  
+### 4/26/21 (2.0 hr)  
+2.0 hr - **Group meeting** working on final report  
+## **Total: 111 hours**
