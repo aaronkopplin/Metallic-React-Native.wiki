@@ -3,10 +3,11 @@
 
 ### Final Deliverables
 * [Abstract](https://docs.google.com/document/d/1bqgQ00KMzG1tgkPfJ5N5bhJ7JHe6FVAa6ppjZ0Bn7LE/edit?usp=sharing)
-* [Final Report](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Final-Report)
 * [Poster Presentation Slides](https://docs.google.com/presentation/d/16yOCM0L5YPd8YEMF0S5K9OQvpBh1xSfSoXa3I6k6bNM/edit?usp=sharing)
 * [Lightning Talk Slides](https://docs.google.com/presentation/d/1JntaStrce70od_r7O7o0Chk59RNSF6h97Nany5EHBM4/edit?usp=sharing)
 * [Lightning Talk Video](https://drive.google.com/file/d/1t5ftGU37Iy4QmWkvcq-XXZokoLmZbidC/view?usp=sharing)
+* [Final Report](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Final-Report)
+
 ### Deliverables
 * [Prospectus](https://github.com/aaronkopplin/Metallic-Android/wiki/Prospectus)
 * [Feasibility Study Report](https://docs.google.com/document/d/1R-9m7JWZvdInR1MdCe9LBCk2_-Ao-qMuptcRif5z-hA/edit?usp=sharing)
