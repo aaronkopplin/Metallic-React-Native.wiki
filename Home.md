@@ -28,13 +28,13 @@
 
 [Sprint 5 Report](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Sprint-5-Report)
 ## Journals
-[Aaron's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Arron-Kopplin's-Journal)
+[Aaron's Journal](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Arron-Kopplin's-Journal)
 
-[Brad's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Brad-Samack's-Journal)
+[Brad's Journal](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal)
 
-[Josh's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Josh-Hubbard's-Journal)
+[Josh's Journal](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Josh-Hubbard's-Journal)
 
-[Myren's Journal](https://github.com/aaronkopplin/Metallic-Android/wiki/Myren-Mitchell's-Journal)
+[Myren's Journal](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Myren-Mitchell's-Journal)
 
 ## Organization
 [Group Meetings](https://github.com/aaronkopplin/Metallic-Android/wiki/x-Group-Meetings-x)
