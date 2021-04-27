@@ -70,6 +70,10 @@ _8.05. Improve their knowledge of relevant standards and the law governing the s
 
 While developing our project, the team strived to make our project match standards already found in the public through other currency transfer applications.
 
-
 # Teamwork Reflection
+For this project, communication was key to making progress during the sprints. We met two to four times each week on discord, regularly staying on the call for more than two hours. Our real time collaboration was highly effective when we were working together on a particular task. Often, one member of the team would be working on a feature, and if they were stuck another team member could quickly suggest alternative solutions. 
+
+We split up much of the work, with areas of focus including each of the main screens of the app, blockchain code, user interface improvements, and database code. This proved to be an effective framework, especially when working on cross functional items, like integrating multiple screens or systems within the app because each team member knew their area of focus well. 
+
 # Conclusion
+Metallic leverages several technologies to create a user experience that gives users confidence when sending and receiving cryptocurrency payments. Thanks to React Native, metallic is cross platform by default and can be deployed to the majority of mobile devices in the world. Additionally, only an internet connection and some cryptocurrency is required to interact with the blockchain and every other account on metallic. Once an account is created on Metallic, users will find it incredibly easy to manage their wallet and interact with other wallet owners. Firebase cloud database makes accounts secure by managing all user account authentication as well as account data, like usernames, emails, passwords, and public addresses. Lastly, metallic ensures cryptocurrency wallet security by storing sensitive information only on the end device. Users can easily back up their wallet by recording their mnemonic phrase, which can be used to recover funds in the event of a lost account or device. 
