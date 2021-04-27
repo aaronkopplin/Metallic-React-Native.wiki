@@ -130,4 +130,7 @@
 # Week 15  
 ### 4/26/21 (2.0 hr)  
 2.0 hr - **Group meeting** working on final report  
-## **Total: 111 hours**
+### 4/27/21 (1.5 hr)  
+1.0 hr - **Group meeting* to continue working on final report  
+0.5 hr - UI fixes to make the overall look of the screens more consistent with each other  
+## **Total: 112.5 hours**
