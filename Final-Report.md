@@ -1,11 +1,47 @@
 Prepared By: Aaron Kopplin, Brad Samack, Josh Hubbard, Myren Mitchell
 
 # Abstract
+Metallic is an intuitive payment platform, that allows users to easily make cryptocurrency payments to their friends based on their Metallic usernames, rather than using long and unwieldy cryptocurrency addresses. Metallic hides the technical details of making cryptocurrency payments, and offers a smooth platform where users can find their friends profiles, and start sending, receiving or requesting payments in seconds - without having to learn how to manage a cryptocurrency wallet, or understand how cryptocurrency payments work under the hood.
+
+The implementation of Metallic is best suited for a mobile application, which would reach the largest audience, while preserving the best user experience. We built Metallic using React Native, which supports both Android and iOS platforms. Each metallic account comes with a secure randomly generated ethereum wallet which can easily accept ethereum deposits. Security is an important concern, so account security is achieved through Firebase user authentication and wallet security is achieved by storing the wallets on the end devices rather than in the cloud. 
+
 # Introduction
+Cryptocurrency is a rapidly growing form of digital payment that opens the door for anyone to immediately make a payment to anyone else in the world at nearly no cost. It represents the end of the era of central banks, and the beginning of the era of uncensorable, distributed, peer to peer commerce.
+
+Though cryptocurrency aims to be an open platform, it still has its shortcomings in that getting started in crypto has a daunting, if not overwhelming, learning curve. It remains nearly inaccessible to those without a technical background, or those not willing or unable to invest time into learning a new way of doing commerce. 
+
+Cryptocurrency transactions happen between public addresses that are usually roughly thirty character outputs of cryptographic hash functions that look something like this: “35hK24tcLEWcgNA4JxpvbkNkoAcDGqQPsP”. To gain mainstream adoption, cryptocurrency needs platforms that make it simple and enjoyable to use, and prevent the user from getting sidetracked or lost in understanding the technical details.
+
+To solve these problems, we have developed a mobile application available on both iOS and Android platforms called Metallic. Metallic allows users to easily manage and send their cryptocurrency without getting overwhelmed by public addresses, private keys, and complicated price charts. On Metallic, you can create a profile which displays your name, username and profile image. To find your friends, just tap on the search icon and type in their name or username. Click on their profile and you can easily add them as a contact for future reference, or begin sending and receiving payments from them. 
+
 # Metallic
 ### Ethers JS
+Ethers JS is a javascript library that connects to an ethereum blockchain data provider, and contains functions for creating and managing ethereum wallets. Ethers JS has useful functions for Ethereum wallets like random wallet generation, wallet recovery from either a private key or mnemonic phrase, creating and signing transactions and connecting to data providers. Metallic uses Ethers JS because it can be integrated into react native projects, unlike other ethereum blockchain libraries. 
+
+### Ropsten
+Ropsten is an Ethereum Test network that Metallic uses to mimic using real cryptocurrency. Ropsten has a public blockchain with an unlimited supply of ether, which is freely available from faucets online like https://faucet.ropsten.be/. Developers can paste their metallic addresses into the faucet and receive test ether at no cost. Ropsten acts nearly identically to the real Ethereum blockchain, and all of the same code can be used to send payments on the real blockchain. The only thing that changes in production code is the provider connection. 
+
+### Infura
+Infura is an Ethereum Blockchain Data provider that Metallic uses to connect to the Ropsten test network. Metallic connects to infura through an HTTP connection and can send transactions to the blockchain and read data from the blockchain like the current gas price or the balance at a particular address. 
+
+### React Native
+Metallic was written in Javascript using the React Native platform for cross platform compatibility. React native supports both Ethers JS and Firebase. 
+
+### Expo
+Expo is a mobile app and development tool that can boot react native apps from source code onto a development device. We used Expo during development to quickly test code. After making changes to the source code, expo can reload part of the app at run time. 
+
 ### Firebase
+Firebase is Google’s scalable cloud database and user management system. Metallic uses Firebase to create user accounts and authenticate users when they log into the app. User account data is associated with each user account, and can be retrieved using the unique identifier associated with each user account. Data is stored on Firebase within collections of documents. This data is then queried, so that we can display it to the user. See Figure XX for a demonstration of how we retrieved a user’s contacts through a query.
+
 ### Repository Organization and Management
+All code for the project is hosted on a public Github repository. Apart from a few javascript files in the main project directory all of the code is contained within the “src” directory. Here we have multiple subdirectories for the app:
+Ethereum: for housing all the javascript files for work on the Ethereum blockchain. 
+Firebase: is for configuring our database and function calls to that database. 
+Screens: makes up the app itself. All individual screen code and functionality is contained here. 
+
+For uploading content to the github we utilized a multitude of branches for separating our work and focusing work on specific features (See Figure XX). This allowed us to each use our own working versions of the app without worry of someone breaking it with code they pushed. It also made it easier for each other to test each other's code and see the changes made on their end because everything was separate so the specific changes were easy to notice. 
+
+
 ## Areas of Technical Growth
 # Software Engineering Code of Ethics and Professional Practice
 
