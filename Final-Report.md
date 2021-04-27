@@ -51,6 +51,27 @@ For uploading content to the github we utilized a multitude of branches for sepa
 
 _Figure 3: list of Github branches Local and Remote_
 
+## UI Design
+The app is divided into four main areas, the Account screen, the Contacts screen, the Search screen, and the Recent Chats screen. Each area represents a major functional component of the app. 
+
+Account Screen: The account screen displays all public account information for both the currently logged in user and, when navigating to another user's account, displays the public information for that user. Public information for accounts includes:
+* The name of the owner of the account, like “Bob Smith”
+* The username of the account, like “@bobSmith”
+* The balance of the account in terms of Ethereum, like “0.15 Eth”
+* The score of the account, which is the number of payments sent and received for that account
+* The profile image of the account
+
+The balance is public information, because account balances are always publicly viewable for any ethereum address on the blockchain. Displaying the score of the account helps to establish account credibility and reduce spam account influence. Lastly, profile images help users to differentiate between multiple accounts with similar names or usernames. 
+
+Additionally, the account screen contains buttons that allow the user to change their profile picture, and to view the QR code that represents their public ethereum address. The QR code is useful, because it is scannable by most wallet apps, and populates the correct address in the receive field when sending cryptocurrency. It is easy to copy and paste the wrong address, or to make a typo when typing the address, which could result in unrecoverable losses of funds. Having a QR code drastically reduces the number of things that can go wrong when sending cryptocurrency. 
+
+The account screen allows users to log out of their account by tapping in the upper left corner, as well as to view the details of their account by tapping in the upper right corner. When viewing account details, users can see their email address, public ethereum address, private wallet key, private wallet mnemonic phrase, and their account name and username. 
+
+* Contacts Screen:
+* Search Screen:
+* Recent Chats Screen:
+
+
 ## Areas of Technical Growth
 Aaron: I had been working on the initial concept of Metallic extensively during the month prior to this semester. Previously, I had written a basic version of metallic in Python, due to my experience with the language and python gui frameworks. Moving to Javascript was a big leap for my skill set. At the beginning of the semester, I had very little javascript experience. I knew a bit about git, but only had previously used commits, pulling and pushing to repositories. This semester, I learned a lot of git for version control during development. I also became familiar with Javascript and React Native. React native is a framework with a lot of hook methods and particular ways of structuring code that I was not familiar with before. I also learned about Firebase and the nature of asynchronous operations. Lastly, my debugging skills improved because there were many scenarios where the code was behaving in unexpected ways that required a lot of analysis and patience to correct. 
 
