@@ -36,7 +36,8 @@ Expo is a mobile app and development tool that can boot react native apps from s
 Firebase is Google’s scalable cloud database and user management system. Metallic uses Firebase to create user accounts and authenticate users when they log into the app. User account data is associated with each user account, and can be retrieved using the unique identifier associated with each user account. Data is stored on Firebase within collections of documents. This data is then queried, so that we can display it to the user. See Figure XX for a demonstration of how we retrieved a user’s contacts through a query.
 
 ![](https://i.ibb.co/999zsGj/image-2.png)
-Figure 2: Example query to firebase in code.
+
+_Figure 2: Example query to firebase in code._
 
 ### Repository Organization and Management
 All code for the project is hosted on a public Github repository. Apart from a few javascript files in the main project directory all of the code is contained within the “src” directory. Here we have multiple subdirectories for the app:
@@ -47,7 +48,8 @@ All code for the project is hosted on a public Github repository. Apart from a f
 For uploading content to the github we utilized a multitude of branches for separating our work and focusing work on specific features (See Figure XX). This allowed us to each use our own working versions of the app without worry of someone breaking it with code they pushed. It also made it easier for each other to test each other's code and see the changes made on their end because everything was separate so the specific changes were easy to notice. 
 
 ![](https://i.ibb.co/4YwgVx1/image-3.png)
-Figure 3: list of Github branches Local and Remote
+
+_Figure 3: list of Github branches Local and Remote_
 
 ## Areas of Technical Growth
 Aaron: I had been working on the initial concept of Metallic extensively during the month prior to this semester. Previously, I had written a basic version of metallic in Python, due to my experience with the language and python gui frameworks. Moving to Javascript was a big leap for my skill set. At the beginning of the semester, I had very little javascript experience. I knew a bit about git, but only had previously used commits, pulling and pushing to repositories. This semester, I learned a lot of git for version control during development. I also became familiar with Javascript and React Native. React native is a framework with a lot of hook methods and particular ways of structuring code that I was not familiar with before. I also learned about Firebase and the nature of asynchronous operations. Lastly, my debugging skills improved because there were many scenarios where the code was behaving in unexpected ways that required a lot of analysis and patience to correct. 
