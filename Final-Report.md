@@ -35,14 +35,26 @@ Firebase is Google’s scalable cloud database and user management system. Metal
 
 ### Repository Organization and Management
 All code for the project is hosted on a public Github repository. Apart from a few javascript files in the main project directory all of the code is contained within the “src” directory. Here we have multiple subdirectories for the app:
-Ethereum: for housing all the javascript files for work on the Ethereum blockchain. 
-Firebase: is for configuring our database and function calls to that database. 
-Screens: makes up the app itself. All individual screen code and functionality is contained here. 
+* Ethereum: for housing all the javascript files for work on the Ethereum blockchain. 
+* Firebase: is for configuring our database and function calls to that database. 
+* Screens: makes up the app itself. All individual screen code and functionality is contained here. 
 
 For uploading content to the github we utilized a multitude of branches for separating our work and focusing work on specific features (See Figure XX). This allowed us to each use our own working versions of the app without worry of someone breaking it with code they pushed. It also made it easier for each other to test each other's code and see the changes made on their end because everything was separate so the specific changes were easy to notice. 
 
 
 ## Areas of Technical Growth
+Aaron: I had been working on the initial concept of Metallic extensively during the month prior to this semester. Previously, I had written a basic version of metallic in Python, due to my experience with the language and python gui frameworks. Moving to Javascript was a big leap for my skill set. At the beginning of the semester, I had very little javascript experience. I knew a bit about git, but only had previously used commits, pulling and pushing to repositories. This semester, I learned a lot of git for version control during development. I also became familiar with Javascript and React Native. React native is a framework with a lot of hook methods and particular ways of structuring code that I was not familiar with before. I also learned about Firebase and the nature of asynchronous operations. Lastly, my debugging skills improved because there were many scenarios where the code was behaving in unexpected ways that required a lot of analysis and patience to correct. 
+
+Brad: Over the course of the semester I learned a great deal about javascript and github. I had no experience with javascript prior to this and learning the language proved to be simpler in some ways and more difficult in others. At times I would find myself underestimating how to implement something and could get hung up on implementing that one thing for a long time. Github on the other hand I have used in the past, but never to the extent we had done on this project. The amount of time we would branch and merge code helped me experience first hand the benefits of working within your own branch for a feature rather than having everyone work on the Master branch. This project also allowed me to learn about different frameworks and solutions. From React-Native and its use for creating multi-platform applications to Google’s Firebase for a database solution. Both of these helped broaden my knowledge on the tools that are out there to develop something and how they could compare to other tools out there.
+
+Josh: Leading up to this semester, I had never worked with any web or cross platform mobile development, though I do have prior experience with native development for iOS and Android. I had also only sparingly used any type of source control, like GitHub, and no prior experience with working with a database, like Google Firebase.
+
+I had to put in a considerable amount of time learning the basic principles of React Native and javascript standards for cross platform mobile development. I also needed to better familiarize myself with using GitHub, though a lot of my knowledge with using it came from Brad. Learning how to effectively and efficiently communicate our app with the database also required a good amount of research and troubleshooting to accomplish without greatly compromising the overall user experience by keeping the database read/write speed decently quick.
+
+I have also gained a good amount of experience with the agile development process and better experience with developing within a group and effectively communicating and coordinating with each other.
+
+Myren: Before starting work on this project, I have never worked with a cross-platform application. The first few weeks had a steep learning curve with understanding React Native and Firebase, but once I was familiar with the tools progress continued smoothly. While learning how to use the platforms, there was a lot of trial and error to see what methods worked best for the project. I spent a lot of my time working with Firebase Storage to learn how to allow users to upload photos to our database, and then learn how to display those pictures in the app. This was a great experience to learn how to work on a project from the initial design to full development on a team. By having to quickly pick up on new development tools, I am confident in my ability to understand and use unfamiliar platforms quickly. I also feel extremely comfortable working with Github and I feel like I have a better understanding of the software development process as a whole.
+
 # Software Engineering Code of Ethics and Professional Practice
 
 ### Principle 1: PUBLIC
