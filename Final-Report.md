@@ -23,6 +23,7 @@ Ropsten is an Ethereum Test network that Metallic uses to mimic using real crypt
 
 ### Infura
 Infura is an Ethereum Blockchain Data provider that Metallic uses to connect to the Ropsten test network. Metallic connects to infura through an HTTP connection and can send transactions to the blockchain and read data from the blockchain like the current gas price or the balance at a particular address. 
+![](https://ibb.co/dJ1mktG)
 
 ### React Native
 Metallic was written in Javascript using the React Native platform for cross platform compatibility. React native supports both Ethers JS and Firebase. 
