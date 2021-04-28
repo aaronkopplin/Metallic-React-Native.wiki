@@ -131,6 +131,8 @@
 2.0 hr - **Group meeting** and finalize sprint 5 deliverables  
 ### 4/20/21 (2.0 hr)  
 2.0 hr - **Group meeting** to work on the presentation slides  
+### 4/21/21 (2.0 hr)  
+2.0 hr - **Group meeting** work on lightning talk slides and poster slides
 ### 4/24/21 (1.0 hr)  
 1.0 hr - Attempted to fix a bug where the app sometimes crashed when navigating to the registration screen, but couldn't figure out a fix to the issue  
 # Week 15  
@@ -140,5 +142,5 @@
 1.0 hr - **Group meeting** to continue working on final report  
 0.5 hr - UI fixes to make the overall look of the screens more consistent with each other  
 ### 4/28/21 (1.5 hr)  
-1.5 hr - **Group meeting** to finish up the final report along with any other remaining turn-ins and last minute code fixes  
-## **Total: 114 hours**
+1.5 hr - **Group meeting** to finish up the final report along with any other remaining final deliverables and last minute code fixes  
+## **Total: 116 hours**
