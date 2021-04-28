@@ -137,7 +137,7 @@
 ### 4/26/21 (2.0 hr)  
 2.0 hr - **Group meeting** working on final report  
 ### 4/27/21 (1.5 hr)  
-1.0 hr - **Group meeting* to continue working on final report  
+1.0 hr - **Group meeting** to continue working on final report  
 0.5 hr - UI fixes to make the overall look of the screens more consistent with each other  
 ### 4/28/21 (1.5 hr)  
 1.5 hr - **Group meeting** to finish up the final report along with any other remaining turn-ins and last minute code fixes  
