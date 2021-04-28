@@ -10,7 +10,9 @@
 [Week 10](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-10) |
 [Week 11](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-11) |
 [Week 12](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-12) |
-[Week 13](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-13)
+[Week 13](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-13) |
+[Week 14](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-14) |
+[Week 15](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Brad-Samack's-Journal#week-15)
 
 ## Week 1
 ### 1/20/2021 (1.0 hour)
@@ -174,4 +176,22 @@ Spent Time Redesigning App on Web to have The Screens be more confined rather th
 Added color to the buttons to make them look more usable taking feedback from the previous sprint as inspiration for the change (0.5 hours)
 
 Solved an issue where the App was not letting accounts be created on mobile devices. Fix is probably placeholder until a better method is worked out (1.0 hours)
-# Total: [99.0 hours]
+
+## Week 14
+### 4/19/2021 (3.5 hours)
+Merging code for Sprint 5, report clean up, and Zen hub management. (3.5 hours)
+
+### 4/20/2021 (2 hours)
+Group Meeting for work on Lightning slides.
+
+### 4/21/2021 (2.5 hours)
+Began Final Report with Group (2.5 hours)
+
+## Week 15
+4/26/2021 (2.0 hours)
+Worked on Final Report with Group (2.0 hours)
+
+4/28/2021 (2.0 hours)
+Finish Up final report deliverables (2.0 hours)
+
+# Total: [111.0 hours]
