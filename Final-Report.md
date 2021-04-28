@@ -70,7 +70,7 @@ Additionally, the account screen contains buttons that allow the user to change 
 
 The account screen allows users to log out of their account by tapping in the upper left corner, as well as to view the details of their account by tapping in the upper right corner. When viewing account details, users can see their email address, public ethereum address, private wallet key, private wallet mnemonic phrase, and their account name and username. 
 
-![](https://i.ibb.co/VmRJ3T4/image-4.png) ![](https://i.ibb.co/60PZ1fK/image-5.png)
+![](https://i.ibb.co/JnfqN8q/Image-4.png) ![](https://i.ibb.co/Sm4ptSP/Image-5.png)
 
 _Figure 4: Account Screen and Account Details Screen_
 
