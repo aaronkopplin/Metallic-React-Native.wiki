@@ -57,7 +57,7 @@ _Figure 3: list of Github branches Local and Remote_
 
 The app is divided into four main areas, the Account screen, the Contacts screen, the Search screen, and the Recent Chats screen. Each area represents a major functional component of the app. 
 
-Account Screen: The account screen displays all public account information for both the currently logged in user and, when navigating to another user's account, displays the public information for that user. Public information for accounts includes:
+### Account Screen: The account screen displays all public account information for both the currently logged in user and, when navigating to another user's account, displays the public information for that user. Public information for accounts includes:
 * The name of the owner of the account, like “Bob Smith”
 * The username of the account, like “@bobSmith”
 * The balance of the account in terms of Ethereum, like “0.15 Eth”
@@ -74,17 +74,17 @@ The account screen allows users to log out of their account by tapping in the up
 
 _Figure 4: Account Screen and Account Details Screen_
 
-* Search Screen: The search screen displays a list of the registered users of the app and allows for one user to search for another user’s account. Three pieces of account information are used when searching for a user: username, full name, and email. This gives the user the ability to easily find any specific user that they are looking for so that they can interact with said user.
+### Search Screen: The search screen displays a list of the registered users of the app and allows for one user to search for another user’s account. Three pieces of account information are used when searching for a user: username, full name, and email. This gives the user the ability to easily find any specific user that they are looking for so that they can interact with said user.
 
-* Contacts Screen: The contacts screen displays a sectioned list of all of the currently logged in user’s contacts. With this, the currently logged in user can quicker navigate to the account screen of someone they are likely to communicate or send payments to, rather than having to do a user search to find and navigate to their account.
+### Contacts Screen: The contacts screen displays a sectioned list of all of the currently logged in user’s contacts. With this, the currently logged in user can quicker navigate to the account screen of someone they are likely to communicate or send payments to, rather than having to do a user search to find and navigate to their account.
 
 ![](https://i.ibb.co/6NngfHD/Image-6.png) ![](https://i.ibb.co/3shP5d2/Image-7.png)
 
 _Figure 5: Search Screen and Contacts Screen_
 
-* Recent Chats Screen: The recent chats screen displays a list of all of the messages you have sent, organized by the recipient of the message. Clicking on an entry will take you to the payments screen, and display all of the messages and payments that have been sent with that user.
+### Recent Chats Screen: The recent chats screen displays a list of all of the messages you have sent, organized by the recipient of the message. Clicking on an entry will take you to the payments screen, and display all of the messages and payments that have been sent with that user.
 
-* Payments Screen: The Payments Screen displays all of the payments between the currently logged in user and the recipient of those messages. Each message or payment is displayed in a bubble, with the messages that the owner of the account has sent on the right, and the messages that have been received on the left. Each message has a memo, and optionally an ethereum payment amount. Users enter a memo, then optionally can enter an amount of Eth to send, and can confirm the payment by tapping the send button. At the top of the screen is the username and profile picture of the user that is the recipient of the messages. Tapping on their profile image will allow the user to view their account.
+### Payments Screen: The Payments Screen displays all of the payments between the currently logged in user and the recipient of those messages. Each message or payment is displayed in a bubble, with the messages that the owner of the account has sent on the right, and the messages that have been received on the left. Each message has a memo, and optionally an ethereum payment amount. Users enter a memo, then optionally can enter an amount of Eth to send, and can confirm the payment by tapping the send button. At the top of the screen is the username and profile picture of the user that is the recipient of the messages. Tapping on their profile image will allow the user to view their account.
 
 ![](https://i.ibb.co/CW8c2Lf/Image-8.png) ![](https://i.ibb.co/bXdG204/Image-9.png)
 
