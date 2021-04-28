@@ -172,8 +172,10 @@ I spend some time cleaning up code and fixing more small issues.
 Team meeting to finish preparing our sprint 5 report.
 
 ### 4/20/2021 (1.5 hours)
+Spent time updating my journal and working on deliverables for the final presentation.
 
 ### 4/21/2021 (2 hours)
+Team meeting working on the poster slides and lightning talk video.
 
 ## Week 15
 
