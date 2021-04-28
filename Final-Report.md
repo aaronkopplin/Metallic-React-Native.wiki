@@ -26,6 +26,8 @@ Infura is an Ethereum Blockchain Data provider that Metallic uses to connect to 
 
 ![](https://i.ibb.co/TqpWP1m/image-1.png)
 
+_Figure 1: Ethereum Blockchain Communication_
+
 ### React Native
 Metallic was written in Javascript using the React Native platform for cross platform compatibility. React native supports both Ethers JS and Firebase. 
 
