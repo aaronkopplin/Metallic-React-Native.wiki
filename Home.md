@@ -9,7 +9,7 @@
 
 [Demo Video](https://drive.google.com/file/d/17RzWBfRGIpdnI4hH6WyeVMDX13WmcAZ2/view?usp=sharing)
 
-[Final Report](https://docs.google.com/document/d/1ps1-OQC5ZqEeSSBD4K0GNQt7zMiaosR8kDA_jzr1XZw/edit?usp=sharing)
+[Final Report](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Final-Report)
 
 ## Deliverables
 [Prospectus](https://github.com/aaronkopplin/Metallic-React-Native/wiki/Prospectus)
