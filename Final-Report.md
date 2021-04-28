@@ -70,6 +70,10 @@ Additionally, the account screen contains buttons that allow the user to change 
 
 The account screen allows users to log out of their account by tapping in the upper left corner, as well as to view the details of their account by tapping in the upper right corner. When viewing account details, users can see their email address, public ethereum address, private wallet key, private wallet mnemonic phrase, and their account name and username. 
 
+![](https://i.ibb.co/VmRJ3T4/image-4.png) ![](https://i.ibb.co/60PZ1fK/image-5.png)
+
+_Figure 4: Account Screen and Account Details Screen_
+
 * Search Screen: The search screen displays a list of the registered users of the app and allows for one user to search for another user’s account. Three pieces of account information are used when searching for a user: username, full name, and email. This gives the user the ability to easily find any specific user that they are looking for so that they can interact with said user.
 
 * Contacts Screen: The contacts screen displays a sectioned list of all of the currently logged in user’s contacts. With this, the currently logged in user can quicker navigate to the account screen of someone they are likely to communicate or send payments to, rather than having to do a user search to find and navigate to their account.
