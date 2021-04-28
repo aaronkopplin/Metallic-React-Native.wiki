@@ -7,7 +7,7 @@
 
 [Lightning Talk Video](https://drive.google.com/file/d/1t5ftGU37Iy4QmWkvcq-XXZokoLmZbidC/view?usp=sharing)
 
-[Demo Video (In Progress)]()
+[Demo Video](https://drive.google.com/file/d/17RzWBfRGIpdnI4hH6WyeVMDX13WmcAZ2/view?usp=sharing)
 
 [Final Report](https://docs.google.com/document/d/1ps1-OQC5ZqEeSSBD4K0GNQt7zMiaosR8kDA_jzr1XZw/edit?usp=sharing)
 
