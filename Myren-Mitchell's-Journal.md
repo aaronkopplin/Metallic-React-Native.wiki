@@ -168,15 +168,22 @@ I spend some time cleaning up code and fixing more small issues.
 
 ## Week 14
 
-### 4/19/2021 ( )
+### 4/19/2021 (2 hours)
 Team meeting to finish preparing our sprint 5 report.
 
-### 4/20/2021 ( )
+### 4/20/2021 (1.5 hours)
 
-### 4/21/2021 ( )
+### 4/21/2021 (2 hours)
 
 ## Week 15
 
-### 4/26/2021 ( )
+### 4/26/2021 (3 hours)
+Started work on the final report and getting plans together for the project showcase.
 
-# Total: 81.5 hours
+### 4/27/2021 (1 hour)
+Continued work on the final report.
+
+### 4/28/2021 (2 hours)
+Finished up work on the final report and fixed small bugs.
+
+# Total: 93 hours
