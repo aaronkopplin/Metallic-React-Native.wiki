@@ -188,10 +188,10 @@ Group Meeting for work on Lightning slides.
 Began Final Report with Group (2.5 hours)
 
 ## Week 15
-4/26/2021 (2.0 hours)
+### 4/26/2021 (2.0 hours)
 Worked on Final Report with Group (2.0 hours)
 
-4/28/2021 (2.0 hours)
+### 4/28/2021 (2.0 hours)
 Finish Up final report deliverables (2.0 hours)
 
 # Total: [111.0 hours]
